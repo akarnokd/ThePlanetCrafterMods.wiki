@@ -44,6 +44,41 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 
 # Features
 
+👍 These work
+
+- Host a co-op world by using one of the (existing or new) saves.
+- Join a co-op world.
+- The host world remembers the backpack and equipment of the client.
+- See each other on the screen as Astronaut Avatar.
+- See each other move around.
+- Change coloring of the host and client avatars via config.
+- Sync up basic Terraformation status; i.e., grass, water shows for both players.
+- Place buildings and items, such as machines, containers, furniture, etc.
+- Place doors/windows on buildings
+- Mine resources
+- Grab items dropped to the ground
+- Add and remove items to/from player-built containers
+- Items dropped animate on the client side
+- Doors open for the other player
+- Unlock blueprint microchips; both players receive unlocks
+
+⚠️ These may not work properly
+
+- Grabbing vegetables or algae
+- Interacting with pre-placed chests (blue/golden)
+- Crafting
+- Accessing machine inventories
+
+⛔ These don't work (but I know about them)
+
+- No jetpack effects
+- No flashlight effect on the other side
+- Asteroids
+- Weather effects
+- Day-night cycle
+- Terraformation progress numbers (their speed shows as zero)
+- Story elements (messages)
+
 # Mod compatibility
 
 Depending on what other mods do to the game, some of them may or may not work properly, at all, or even break this mod.
