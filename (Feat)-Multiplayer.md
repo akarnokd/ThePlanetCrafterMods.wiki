@@ -16,6 +16,16 @@ Currently, this means the ability to play a world (new or existing save) by two 
   - If running on the same network (both computers behind NAT or a router), have the host start the game, then on the right side, read off the IP address (without the port) on the main screen.
 - On the client, open `akarnokd.theplanetcraftermods.featmultiplayer.cfg`, find `[Client]`, and set `HostAddress` to the host's IP address.
 
+# ⚠️ Warnings
+
+:warning: The mod is under active development. Things may not work, things may get weird, things may get out of sync.
+
+:warning: Currently the mod doesn't support encrypted connections between the host and the client.
+
+:warning: Play with someone you trust. Not everything is validated yet and most client messages are accepted at face value.
+
+:warning: Backup your save!
+
 # Troubleshooting
 
 The game and this mod creates log files in the game's save directory:
