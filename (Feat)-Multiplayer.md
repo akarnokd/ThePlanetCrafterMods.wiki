@@ -15,8 +15,18 @@ See the sections below for working, non-working and unknown mods.
 
 ## Working mods
 
+Legend:
+- 🌵 works, but some action needs to be taken
+- 🆗 works, can be on either or both host and client
+
 |Mod name|Author|Version|Link|Status|
 |---|---|---|---|---|
+| [(Cheat) Inventory Stacking](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-inventory-stacking) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 Install for both host & client |
+| [(UI) Hungarian Translation](https://github.com/akarnokd/ThePlanetCrafterMods#ui-hungarian-translation) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
+| [(UI) Show Consumable Counts](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-consumable-counts) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
+| [(UI) Show MultiTool Mode](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-multitool-mode) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
+| [(UI) Show Player Inventory Counts](https://github.com/akarnokd/ThePlanetCrafterMods#ui-player-inventory-counts) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
+| [(UI) Sort Saves](https://github.com/akarnokd/ThePlanetCrafterMods#ui-short-saves) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 
 ## Not working mods
 
@@ -25,7 +35,12 @@ See the sections below for working, non-working and unknown mods.
 
 ## Unknown
 
+Anything not listed in the previous two sections not yet tested with this mod.
+
 |Mod name|Author|Version|Link|Status|
 |---|---|---|---|---|
 
+
 # Future plans
+
+# FAQ
