@@ -13,6 +13,10 @@ This page documents the **(Feat) Multiplayer** mod.
 Depending on what other mods do to the game, some of them may or may not work properly, at all, or even break this mod.
 See the sections below for working, non-working and unknown mods.
 
+ℹ️ All sorts of mods can be found here:
+- https://planet-crafter.fandom.com/wiki/Modding#Current_Mods
+- https://www.nexusmods.com/planetcrafter/mods/
+
 ## Working mods
 
 Legend:
