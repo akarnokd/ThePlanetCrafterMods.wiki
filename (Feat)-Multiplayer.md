@@ -61,6 +61,8 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Items dropped animate on the client side
 - Doors open for the other player
 - Unlock blueprint microchips; both players receive unlocks
+- Set text on containers, labels
+- Set colors on beacons
 
 ⚠️ These may not work properly
 
@@ -71,6 +73,7 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 
 ⛔ These don't work (but I know about them)
 
+- Deconstructing on the client
 - No jetpack effects
 - No flashlight effect on the other side
 - Asteroids
