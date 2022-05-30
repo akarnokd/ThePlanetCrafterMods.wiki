@@ -18,6 +18,7 @@ See the sections below for working, non-working and unknown mods.
 Legend:
 - 🌵 works, but some action needs to be taken
 - 🆗 works, can be on either or both host and client
+- 👻 ~~g~~host only
 
 |Mod name|Author|Version|Link|Status|
 |---|---|---|---|---|
@@ -39,7 +40,7 @@ Anything not listed in the previous two sections not yet tested with this mod.
 
 |Mod name|Author|Version|Link|Status|
 |---|---|---|---|---|
-
+| [*](https://github.com/akarnokd/ThePlanetCrafterMods#mods) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | ⚠️ not tried them yet |
 
 # Future plans
 
