@@ -2,9 +2,35 @@ This page documents the **(Feat) Multiplayer** mod.
 
 # Introduction
 
-# Install
+This mod adds (some level of) multiplayer support to *The Planet Crafter*. 
+
+Currently, this means the ability to play a world (new or existing save) by two players (host, client).
+
+# Installation
+
+- Install [BepInEx](https://planet-crafter.fandom.com/wiki/Modding#Using_Mods).
+- Download the `akarnokd-FeatMultiplayer.zip` for both the host and client.
+- Extract the zip into the `BepInEx\plugins` directory. 
+  - Please keep the folder inside the zip so you'll end up with `BepInEx\plugins\akarnokd - (Feat) Multiplayer`
+- Ask the host for its IP address.
+  - If running on the same network (both computers behind NAT or a router), have the host start the game, then on the right side, read off the IP address (without the port) on the main screen.
+- On the client, open `akarnokd.theplanetcraftermods.featmultiplayer.cfg`, find `[Client]`, and set `HostAddress` to the host's IP address.
+
+# Troubleshooting
+
+The game and this mod creates log files in the game's save directory:
+
+`%USERPROFILE%\AppData\LocalLow\MijuGames\Planet Crafter`
+
+- `Player.log`
+- `Player_Client.log`
+- `Player_Host.log`
+
+When reporting issues, please post these logs and if possible, post the save `Survival-x.json` as well.
 
 # Configuration
+
+The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featmultiplayer.cfg`
 
 # Features
 
@@ -31,7 +57,7 @@ Legend:
 | [(UI) Show Consumable Counts](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-consumable-counts) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Show MultiTool Mode](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-multitool-mode) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Show Player Inventory Counts](https://github.com/akarnokd/ThePlanetCrafterMods#ui-player-inventory-counts) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
-| [(UI) Sort Saves](https://github.com/akarnokd/ThePlanetCrafterMods#ui-short-saves) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
+| [(UI) Sort Saves](https://github.com/akarnokd/ThePlanetCrafterMods#ui-sort-saves) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 
 ## Not working mods
 
@@ -49,3 +75,20 @@ Anything not listed in the previous two sections not yet tested with this mod.
 # Future plans
 
 # FAQ
+
+### Can more than one client join?
+
+No.
+
+### Will the mod support more than one client?
+
+Maybe.
+
+### Why does the other player look like that?
+
+We don't have a full player model and I couldn't get anything other than these flat-images to work.
+
+### UPnP says `error`
+
+There could be a problem reaching your nearby router or NAT device, it doesn't support UPnP, or you are not behind NAT/router.
+If your router does support UPnP, you may need to manually add port mapping in the device's setup.
