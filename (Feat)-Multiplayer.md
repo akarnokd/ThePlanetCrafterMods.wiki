@@ -43,11 +43,11 @@ The game and this mod creates log files in the game's save directory:
 
 `%USERPROFILE%\AppData\LocalLow\MijuGames\Planet Crafter`
 
-- `Player.log`
-- `Player_Client.log`
-- `Player_Host.log`
+- `Player.log` *(both sides)*
+- `Player_Client.log` *(client side only)*
+- `Player_Host.log` *(host side only)*
 
-When reporting issues, please post these logs and if possible, post the save `Survival-x.json` as well.
+When reporting issues, please post these logs and if possible, post the save of the *Host* `Survival-x.json` as well.
 
 # Configuration
 
