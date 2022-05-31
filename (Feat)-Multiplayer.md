@@ -72,6 +72,7 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Grabbing vegetables or algae
 - Interacting with pre-placed chests (blue/golden)
 - Accessing machine inventories
+- Unequipping certain types of equipment
 
 ⛔ These don't work (but I know about them)
 
