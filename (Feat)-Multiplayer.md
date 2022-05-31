@@ -14,7 +14,16 @@ Currently, this means the ability to play a world (new or existing save) by two 
   - Please keep the folder inside the zip so you'll end up with `BepInEx\plugins\akarnokd - (Feat) Multiplayer`
 - Ask the host for its IP address.
   - If running on the same network (both computers behind NAT or a router), have the host start the game, then on the right side, read off the IP address (without the port) on the main screen.
-- On the client, open `akarnokd.theplanetcraftermods.featmultiplayer.cfg`, find `[Client]`, and set `HostAddress` to the host's IP address.
+- On the client, open `akarnokd.theplanetcraftermods.featmultiplayer.cfg`, find `[Client]`, and set `HostAddress` to the host's IP address. Example:
+
+  ```
+  [Client]
+
+  ## The IP address where the Host can be located from the client.
+  # Setting type: String
+  # Default value: 
+  HostAddress = 192.168.0.100
+  ```
 
 # ⚠️ Warnings
 
