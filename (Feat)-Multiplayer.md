@@ -79,7 +79,7 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Asteroids
 - Weather effects
 - Day-night cycle
-- Terraformation progress numbers (their speed shows as zero)
+- Terraformation speed (their speed shows as zero)
 - Story elements (messages)
 
 # Mod compatibility
@@ -109,8 +109,15 @@ Legend:
 
 ## Not working mods
 
+Legend:
+- 🌵 doesn't work on its own but there might be a workaround
+- ⛔ doesn't work at all and can't be fixed from this end
+
 |Mod name|Author|Version|Link|Status|
 |---|---|---|---|---|
+| OreExtractorTweaks | Lathrey | <= 2.1.0 | [Lathrey-OreExtractorTweaks.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.1.0) | :cactus: Conflicting on its own<sup>1</sup> |
+
+- <sup>1</sup> May work when the **(Cheat) Machine Remote Deposit** mod of mine is also installed.
 
 ## Unknown
 
