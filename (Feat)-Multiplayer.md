@@ -46,7 +46,7 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 
 # Features
 
-👍 These work
+👍 These should work
 
 - Host a co-op world by using one of the (existing or new) saves.
 - Join a co-op world.
@@ -57,6 +57,7 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Sync up basic Terraformation status; i.e., grass, water shows for both players.
 - Place buildings and items, such as machines, containers, furniture, etc.
 - Place doors/windows on buildings
+- Crafting
 - Mine resources
 - Grab items dropped to the ground
 - Add and remove items to/from player-built containers
@@ -70,7 +71,6 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 
 - Grabbing vegetables or algae
 - Interacting with pre-placed chests (blue/golden)
-- Crafting
 - Accessing machine inventories
 
 ⛔ These don't work (but I know about them)
@@ -83,6 +83,8 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Day-night cycle
 - Terraformation speed (their speed shows as zero)
 - Story elements (messages)
+- Door animation when both players move around it
+- Client Ti sync inconsistencies
 
 # Mod compatibility
 
