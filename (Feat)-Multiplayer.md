@@ -86,6 +86,7 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Story elements (messages)
 - Door animation when both players move around it
 - Client Ti sync inconsistencies
+- UPnP port mapping
 
 # Mod compatibility
 
