@@ -26,6 +26,8 @@ Currently, this means the ability to play a world (new or existing save) by two 
 
 :warning: Backup your save!
 
+:warning: Patches the vanilla game all over the place so this mod and other mods may break each other.
+
 # Troubleshooting
 
 The game and this mod creates log files in the game's save directory:
