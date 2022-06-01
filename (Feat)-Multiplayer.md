@@ -75,11 +75,13 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Unlock blueprint microchips; both players receive unlocks
 - Set text on containers, labels
 - Set colors on beacons
+- Interacting with pre-placed chests (blue/golden)
+- Terraformation speed (their speed shows as zero)
+- UPnP port mapping
 
 ⚠️ These may not work properly
 
 - Grabbing vegetables or algae
-- Interacting with pre-placed chests (blue/golden)
 - Accessing machine inventories
 - Unequipping certain types of equipment
 
@@ -91,11 +93,9 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Asteroids
 - Weather effects
 - Day-night cycle
-- Terraformation speed (their speed shows as zero)
 - Story elements (messages)
-- Door animation when both players move around it
 - Client Ti sync inconsistencies
-- UPnP port mapping
+- Door animation when both players move around it
 
 # Mod compatibility
 
