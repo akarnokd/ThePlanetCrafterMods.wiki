@@ -76,7 +76,7 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Set text on containers, labels
 - Set colors on beacons
 - Interacting with pre-placed chests (blue/golden)
-- Terraformation speed (their speed shows as zero)
+- Terraformation speed
 - UPnP port mapping
 
 ⚠️ These may not work properly
