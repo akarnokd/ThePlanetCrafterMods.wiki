@@ -81,10 +81,12 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Launching rockets by both parties
 - See meteor shower and impacts on both sides
 - Accessing machine inventories
+- Asteroid resources syncing
 
 ⚠️ These may not work properly
 
 - Grabbing vegetables or algae
+- Asteroid impact syncing
 - Unequipping certain types of equipment
 
 ⛔ These don't work properly or at all (but I know about them)
@@ -92,8 +94,7 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Deconstructing on the client
 - No jetpack effects
 - No flashlight effect on the other side
-- Asteroid impact syncing
-- Asteroid resources syncing
+- Asteroid rocks not in sync or not visible
 - Weather effects
 - Day-night cycle
 - Story elements (messages)
