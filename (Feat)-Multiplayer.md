@@ -78,19 +78,22 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Interacting with pre-placed chests (blue/golden)
 - Terraformation speed
 - UPnP port mapping
+- Launching rockets by both parties
+- See meteor shower and impacts on both sides
+- Accessing machine inventories
 
 ⚠️ These may not work properly
 
 - Grabbing vegetables or algae
-- Accessing machine inventories
 - Unequipping certain types of equipment
 
-⛔ These don't work (but I know about them)
+⛔ These don't work properly or at all (but I know about them)
 
 - Deconstructing on the client
 - No jetpack effects
 - No flashlight effect on the other side
-- Asteroids
+- Asteroid impact syncing
+- Asteroid resources syncing
 - Weather effects
 - Day-night cycle
 - Story elements (messages)
