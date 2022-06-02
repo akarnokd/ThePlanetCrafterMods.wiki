@@ -115,12 +115,15 @@ Legend:
 
 |Mod name|Author|Version|Link|Status|
 |---|---|---|---|---|
+| [(Cheat) Asteroid Landing Position Override]() | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗<sup>1</sup> |
 | [(Cheat) Inventory Stacking](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-inventory-stacking) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 Install for both host & client |
 | [(UI) Hungarian Translation](https://github.com/akarnokd/ThePlanetCrafterMods#ui-hungarian-translation) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Show Consumable Counts](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-consumable-counts) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Show MultiTool Mode](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-multitool-mode) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Show Player Inventory Counts](https://github.com/akarnokd/ThePlanetCrafterMods#ui-player-inventory-counts) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Sort Saves](https://github.com/akarnokd/ThePlanetCrafterMods#ui-sort-saves) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
+
+- <sup>1</sup> Detects the multiplayer mod and disables itself on the client in multiplayer games.
 
 ## Not working mods
 
