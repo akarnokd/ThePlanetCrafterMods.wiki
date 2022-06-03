@@ -45,7 +45,7 @@ The `version_info_repository.xml` has the following format:
     - `version` attribute (exclusive with `discover` and `method`): *contains a concrete version number in [semver](https://semver.org/) format*
     - `discover` attribute: *url to a file to be parsed for the current version*
     - `method` attribute: *how to find the version number in the file; supported values:*
-      - `BepInPluginVersionQuote`: *looks for the `BepInPlugin annotation and the last string in quotes*
+      - `BepInPluginVersionQuote`: *looks for the `BepInPlugin` annotation and the last string in quotes*
       - `CsprojVersionTag`: *looks for the first `<Version>` XML element and extracts the version number*
     - `link` attribute: *where the newest version can be downloaded*
     - `changelog` elements (0+): *optionally list the changelog of each version*
