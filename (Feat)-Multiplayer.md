@@ -100,6 +100,7 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Story elements (messages)
 - Client Ti sync inconsistencies
 - Door animation when both players move around it
+- Spamming the launch button triggers multiple meteor events
 
 # Mod compatibility
 
