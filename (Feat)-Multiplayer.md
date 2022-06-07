@@ -84,10 +84,13 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Asteroid resources syncing
 - Grabbing vegetables or algae
 - Seeing the same trees grow
+- Sync of day-night cycle
+- Sync environmental effects (storms, rains, etc)
 
 ⚠️ These may not work properly
 
 - Unequipping certain types of equipment
+- clicking on inventory items too many times (duplication)
 
 ⛔ These don't work properly or at all (but I know about them)
 
@@ -100,7 +103,7 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Story elements (messages)
 - Client Ti sync inconsistencies
 - Door animation when both players move around it
-- Spamming the launch button triggers multiple meteor events
+- Sky backdrop sync (moons can look out of phase)
 
 # Mod compatibility
 
