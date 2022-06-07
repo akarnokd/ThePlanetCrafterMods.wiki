@@ -82,11 +82,11 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - See meteor shower and impacts on both sides
 - Accessing machine inventories
 - Asteroid resources syncing
+- Grabbing vegetables or algae
+- Seeing the same trees grow
 
 ⚠️ These may not work properly
 
-- Grabbing vegetables or algae
-- Asteroid impact syncing
 - Unequipping certain types of equipment
 
 ⛔ These don't work properly or at all (but I know about them)
