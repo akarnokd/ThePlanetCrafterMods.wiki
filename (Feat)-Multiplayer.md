@@ -104,6 +104,8 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Client Ti sync inconsistencies
 - Door animation when both players move around it
 - Sky backdrop sync (moons can look out of phase)
+- Client's grass/green surfaces not syncing up for some reason
+- Host's Ti gets stuck even though the individual components grow properly
 
 # Mod compatibility
 
