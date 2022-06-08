@@ -90,22 +90,20 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Deconstructing on the client
 - Game mode sync (chill, standard, intense, etc)
 - Dying and death chests (standard only)
+- Story elements (messages)
+- See each other's flashlights
+- Terrain greening upon joining the host
 
 ⚠️ These may not work properly
 
-- N/A
+- Story events (should trigger meteor events, but never got that far in testing).
 
 ⛔ These don't work properly or at all (but I know about them)
 
 - No jetpack effects
-- No flashlight effect on the other side
 - Asteroid rocks not in sync or not visible
-- Story elements (messages)
-- Client Ti sync inconsistencies
 - Door animation when both players move around it
 - Sky backdrop sync (moons can look out of phase)
-- Client's grass/green surfaces not syncing up for some reason
-- Host's Ti gets stuck even though the individual components grow properly
 
 # Mod compatibility
 
