@@ -86,20 +86,19 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Seeing the same trees grow
 - Sync of day-night cycle
 - Sync environmental effects (storms, rains, etc)
+- Equipping and unequipping equipment (client)
+- Deconstructing on the client
 
 ⚠️ These may not work properly
 
-- Unequipping certain types of equipment
-- clicking on inventory items too many times (duplication)
+- N/A
 
 ⛔ These don't work properly or at all (but I know about them)
 
-- Deconstructing on the client
 - No jetpack effects
 - No flashlight effect on the other side
 - Asteroid rocks not in sync or not visible
 - Weather effects
-- Day-night cycle
 - Story elements (messages)
 - Client Ti sync inconsistencies
 - Door animation when both players move around it
