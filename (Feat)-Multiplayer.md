@@ -88,6 +88,8 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Sync environmental effects (storms, rains, etc)
 - Equipping and unequipping equipment (client)
 - Deconstructing on the client
+- Game mode sync (chill, standard, intense, etc)
+- Dying and death chests (standard only)
 
 ⚠️ These may not work properly
 
@@ -98,7 +100,6 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - No jetpack effects
 - No flashlight effect on the other side
 - Asteroid rocks not in sync or not visible
-- Weather effects
 - Story elements (messages)
 - Client Ti sync inconsistencies
 - Door animation when both players move around it
