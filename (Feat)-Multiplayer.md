@@ -155,8 +155,10 @@ Legend:
 | [(UI) Sort Saves](https://github.com/akarnokd/ThePlanetCrafterMods#ui-sort-saves) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | Asteroid Tweaks | Lathrey | 2.1.0 | [Lathrey-AsteroidTweaks.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.1.0) | 🌵 Install for both host & client |
 | Auto Move | Lathrey | 2.5.0 | [Lathrey-AutoMove.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.5.0) | 🆗 |
+| Disable Build Constraints | Lathrey | 2.5.0 | [Lathrey-DisableBuildConstraints.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.5.0) | 🆗 |
 | Improve Performance | Lathrey | 2.5.0 | [Lathrey-ImprovePerformance.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.5.0) | 🆗 |
 | Toggle Fog | Lathrey | 2.5.0 | [Lathrey-ToggleFog.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.5.0) | 🆗 |
+
 
 - <sup>1</sup> Detects the multiplayer mod and disables itself on the client in multiplayer games.
 
