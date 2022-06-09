@@ -547,6 +547,6 @@ Inventory inv = apiGetClientEquipment(1);
 inv.GetInsideWorldObjects().Clear();
 inv.SetSize(6);
 
-apiSendInventory(0, inv);
-apiSignal(0);
+apiSendInventory(1, inv);
+apiSignal(1);
 ```
