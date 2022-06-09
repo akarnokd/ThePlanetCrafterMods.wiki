@@ -237,7 +237,9 @@ If your router does support UPnP, you may need to manually add port mapping in t
 
 The mod specifies a public API that can be used for 
 - detecting the current mode (singleplayer or multiplayer),
-- creating and processing custom messages.
+- creating and processing custom messages,
+- sending standard objects as messages,
+- retrieving client backpack and equipment inventories.
 
 They are defined as delegate fields on the `FeatMultiplayer.Plugin` class to avoid paying the cost of reflective method calls for softly-depending mods.
 
