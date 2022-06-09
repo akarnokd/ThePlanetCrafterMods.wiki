@@ -288,6 +288,8 @@ private void Awake()
 
         Action<int, WorldObject> apiSendWorldObject = GetApi(pi, "apiSendWorldObject")
 
+        Action<object, Action<object>> apiSuppressInventoryChangeWhile
+              = GetApi(pi, "apiSuppressInventoryChangeWhile")
     }   
 
     // For convenience
