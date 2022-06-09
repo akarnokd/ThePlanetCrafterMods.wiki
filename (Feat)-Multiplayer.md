@@ -529,3 +529,24 @@ if (inv != null)
     inv.AddItem(wo);
 }
 ```
+
+### apiSendInventory
+
+Host only. Sends the entire inventory object to the client, including its size and content.
+
+:information_source: The inventory gets automatically created on the client if it didn't exist.
+
+🚫 Multi-client is currently not supported so the clientId parameter is ignored.
+
+:information_source: The message is only queued and may not be sent immediately. Use the `apiSignal` to
+send it out over the network immediately.
+
+```cs
+Inventory inv = apiGetClientEquipment(1);
+
+inv.GetInsideWorldObjects().Clear();
+inv.SetSize(6);
+
+apiSendInventory(0, inv);
+apiSignal(0);
+```
