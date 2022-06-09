@@ -145,18 +145,18 @@ Legend:
 
 |Mod name|Author|Version|Link|Status|
 |---|---|---|---|---|
-| [(Cheat) Asteroid Landing Position Override](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-asteroid-landing-position-override) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗<sup>1</sup> |
+| [(Cheat) Asteroid Landing Position Override](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-asteroid-landing-position-override) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 <sup>1</sup> |
 | [(Cheat) Auto Consume](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-auto-consume-oxygen-water-food) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
-| [(Cheat) Inventory Stacking](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-inventory-stacking) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 Install for both host & client |
+| [(Cheat) Inventory Stacking](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-inventory-stacking) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>2</sup> |
 | [(Fix) International Loading](https://github.com/akarnokd/ThePlanetCrafterMods#fix-international-loading) | 😊 | latest |[File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(Misc) Plugin Update Checker](https://github.com/akarnokd/ThePlanetCrafterMods/wiki/(Misc)-Plugin-Update-Checker) | 😊 | latest |[File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Hungarian Translation](https://github.com/akarnokd/ThePlanetCrafterMods#ui-hungarian-translation) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Show Consumable Counts](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-consumable-counts) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Show MultiTool Mode](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-multitool-mode) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Show Player Inventory Counts](https://github.com/akarnokd/ThePlanetCrafterMods#ui-player-inventory-counts) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
-| [(UI) Show Rocket Counts](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-rocket-counts) | 😊 | 1.0.0.3 | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 👻 <sup>2</sup> |
+| [(UI) Show Rocket Counts](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-rocket-counts) | 😊 | 1.0.0.3 | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 👻 <sup>3</sup> |
 | [(UI) Sort Saves](https://github.com/akarnokd/ThePlanetCrafterMods#ui-sort-saves) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
-| Asteroid Tweaks | Lathrey | 2.1.0 | [Lathrey-AsteroidTweaks.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.1.0) | 🌵 Install for both host & client |
+| Asteroid Tweaks | Lathrey | 2.1.0 | [Lathrey-AsteroidTweaks.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.1.0) | 🌵 <sup>2</sup> |
 | Auto Move | Lathrey | 2.5.0 | [Lathrey-AutoMove.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.5.0) | 🆗 |
 | Disable Build Constraints | Lathrey | 2.5.0 | [Lathrey-DisableBuildConstraints.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.5.0) | 🆗 |
 | Improve Performance | Lathrey | 2.5.0 | [Lathrey-ImprovePerformance.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.5.0) | 🆗 |
@@ -176,7 +176,8 @@ Legend:
 | Compass Always Visible | doublestop | 0.0.1 | [CompassAlwaysVisible-0.0.1.zip](https://github.com/doublestop/planetcrafter-mods/releases/tag/All_Mods_v5) | 🆗 |
 
 - <sup>1</sup> Detects the multiplayer mod and disables itself on the client in multiplayer games.
-- <sup>2</sup> Have to find a way to efficiently recount rockets on the client.
+- <sup>2</sup> Install on both the host and the client.
+- <sup>3</sup> Have to find a way to efficiently recount rockets on the client.
 
 ## Incompatible mods
 
