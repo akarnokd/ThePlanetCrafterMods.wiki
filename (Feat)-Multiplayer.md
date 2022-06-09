@@ -159,6 +159,12 @@ Legend:
 | Improve Performance | Lathrey | 2.5.0 | [Lathrey-ImprovePerformance.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.5.0) | 🆗 |
 | Toggle Fog | Lathrey | 2.5.0 | [Lathrey-ToggleFog.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.5.0) | 🆗 |
 | Better Jetpack | aedenthorn | 0.1.1 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/5/) | 🆗 |
+| Custom Flashlight | aedenthorn | 0.2.0 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/7) | 🌵 Install for both host & client |
+| Drill Sound | aedenthorn | 0.1.0 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/6) | 🆗 |
+| Remote Storage Access | aedenthron | 0.2.1 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/13/) | 🆗 |
+| Quick Rotate | aedenthorn | 0.1.0 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/15) | 🆗 |
+| Quick Store | aedenthron | 0.3.6 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/10/) | 🆗 |
+| Show Next Unlockables | aedenthron | 0.1.0 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/18) | :ok: |
 
 - <sup>1</sup> Detects the multiplayer mod and disables itself on the client in multiplayer games.
 
