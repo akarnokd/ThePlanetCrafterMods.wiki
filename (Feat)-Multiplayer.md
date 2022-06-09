@@ -344,6 +344,8 @@ Registers a `Func` object that will be called when a non-standard message is par
 This function will receive the client identifier, the raw message string and a queue to talk to the UI thread. The function
 should return `true` if it successfully identified and parsed the message so no other parsers need to be tried.
 
+🚫 Multi-client is currently not supported so the clientId parameter is ignored.
+
 ```cs
 // register the method
 apiAddMessageParser(ParseMyMessage);
