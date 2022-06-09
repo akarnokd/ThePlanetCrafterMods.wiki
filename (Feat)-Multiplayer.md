@@ -154,6 +154,7 @@ Legend:
 | [(UI) Show Consumable Counts](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-consumable-counts) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Show MultiTool Mode](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-multitool-mode) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Show Player Inventory Counts](https://github.com/akarnokd/ThePlanetCrafterMods#ui-player-inventory-counts) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
+| [(UI) Show Rocket Counts](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-rocket-counts) | 😊 | 1.0.0.3 | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 👻 <sup>2</sup> |
 | [(UI) Sort Saves](https://github.com/akarnokd/ThePlanetCrafterMods#ui-sort-saves) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | Asteroid Tweaks | Lathrey | 2.1.0 | [Lathrey-AsteroidTweaks.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.1.0) | 🌵 Install for both host & client |
 | Auto Move | Lathrey | 2.5.0 | [Lathrey-AutoMove.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.5.0) | 🆗 |
@@ -175,6 +176,7 @@ Legend:
 | Compass Always Visible | doublestop | 0.0.1 | [CompassAlwaysVisible-0.0.1.zip](https://github.com/doublestop/planetcrafter-mods/releases/tag/All_Mods_v5) | 🆗 |
 
 - <sup>1</sup> Detects the multiplayer mod and disables itself on the client in multiplayer games.
+- <sup>2</sup> Have to find a way to efficiently recount rockets on the client.
 
 ## Incompatible mods
 
