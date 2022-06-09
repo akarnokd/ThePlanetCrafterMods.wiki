@@ -165,6 +165,10 @@ Legend:
 | Quick Rotate | aedenthorn | 0.1.0 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/15) | 🆗 |
 | Quick Store | aedenthron | 0.3.6 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/10/) | 🆗 |
 | Show Next Unlockables | aedenthron | 0.1.0 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/18) | 🆗 |
+| Fix Shallow Water | CarlKenner | 0.0.1 | [Link](https://github.com/CarlKenner/planetcrafter-mods/releases/latest) | 🆗 |
+| Fix Units | CarlKenner | 0.0.1 | [Link](https://github.com/CarlKenner/planetcrafter-mods/releases/latest) | 🆗 |
+| Discord Presence | Ludeo | 1.0.0 | [Discord.Presence.zip](https://github.com/Ludeo/PlanetCrafterMods/releases/tag/v2) | 🆗 |
+| Terraformation Details Overlay | Ludeo | 1.0.0 | [Terraformation.Details.Overlay.zip](https://github.com/Ludeo/PlanetCrafterMods/releases/tag/v2) | 🆗 |
 
 - <sup>1</sup> Detects the multiplayer mod and disables itself on the client in multiplayer games.
 
@@ -185,6 +189,7 @@ Legend:
 | Craft from Containers | aedenthorn | <= 0.3.2 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/9) | ⛔ <sup>7</sup> |
 | Spawn Objects | aedenthron | <= 0.3.0 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/12) | ⛔ <sup>8</sup> |
 | Storage Customization | aedenthorn | <= 0.3.2 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/8) | ⛔ <sup>9</sup> |
+| Shortcuts | doublestop | 0.0.5 | [Shortcuts-0.0.5.zip](https://github.com/doublestop/planetcrafter-mods/releases/tag/All_Mods_v5) | 🌵 <sup>10</sup> |
 
 - <sup>1</sup> May work when the **(Cheat) Machine Remote Deposit** mod of mine is also installed.
 - <sup>2</sup> Runs with its own state and bypasses the vanilla day-night cycle. 
@@ -195,6 +200,7 @@ Legend:
 - <sup>7</sup> Conflicting overrides; the host has to deduce materials.
 - <sup>8</sup> Creates objects on the client (`WorldObjectsHandler.CreateXXX` use).
 - <sup>9</sup> Modifies inventory size on the client, patches equipment change callbacks (not used on client).
+- <sup>10</sup> Quickload borks the gamestate and network state on both host or client.
 
 ## Unknown
 
