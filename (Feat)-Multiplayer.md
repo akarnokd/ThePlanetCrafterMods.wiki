@@ -53,6 +53,26 @@ When reporting issues, please post these logs and if possible, post the save of 
 
 The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featmultiplayer.cfg`
 
+# Keyboard shortcuts
+
+### <kbd>T</kbd>
+
+Teleport to the other player (both sides).
+
+### <kbd>I</kbd>
+
+Add some inventory items on the host.
+
+### <kbd>P</kbd>
+
+Trigger all kinds of meteor events on the host (one after the other).
+
+### <kbd>H</kbd>
+
+Toggle health/food/water drain (both sides).
+
+:information_source: Currently, drains are slowed down to allow testing stuff without dying all the time.
+
 # Features
 
 ### 👍 These should work
