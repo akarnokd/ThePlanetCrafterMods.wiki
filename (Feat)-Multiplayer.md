@@ -253,7 +253,8 @@ using BepInEx;
 [BepInDependency(modFeatMultiplayerGuid, BepInDependency.DependencyFlags.SoftDependency)]
 class SomePlugin : BaseUnityPlugin {
 
-    const string modFeatMultiplayerGuid = "akarnokd.theplanetcraftermods.featmultiplayer";
+    const string modFeatMultiplayerGuid 
+         = "akarnokd.theplanetcraftermods.featmultiplayer";
 
 }
 ```
@@ -267,7 +268,9 @@ using BepInEx.Bootstrap;
 private void Awake() 
 {
 
-    if (Chainloader.PluginInfos.TryGetValue(modFeatMultiplayerGuid, out BepInEx.PluginInfo pi)) {
+    if (Chainloader.PluginInfos.TryGetValue(
+            modFeatMultiplayerGuid, out BepInEx.PluginInfo pi)) 
+    {
 
         Func<string> apiGetMultiplayerMode = GetApi(pi, "apiGetMultiplayerMode");
 
@@ -285,12 +288,13 @@ private void Awake()
 
         Action<int, WorldObject> apiSendWorldObject = GetApi(pi, "apiSendWorldObject")
 
-   }   
+    }   
 
-   static T GetApi<T>(BepInEx.PluginInfo pi, string name) 
-   {
+    // For convenience
+    static T GetApi<T>(BepInEx.PluginInfo pi, string name) 
+    {
         return (T)AccessTools.Field(pi.Instance.GetType(), name).GetValue(null);
-   }
+    }
 }
 ```
 
