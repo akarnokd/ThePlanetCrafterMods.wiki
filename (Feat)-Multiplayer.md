@@ -164,7 +164,7 @@ Legend:
 | Remote Storage Access | aedenthron | 0.2.1 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/13/) | 🆗 |
 | Quick Rotate | aedenthorn | 0.1.0 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/15) | 🆗 |
 | Quick Store | aedenthron | 0.3.6 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/10/) | 🆗 |
-| Show Next Unlockables | aedenthron | 0.1.0 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/18) | :ok: |
+| Show Next Unlockables | aedenthron | 0.1.0 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/18) | 🆗 |
 
 - <sup>1</sup> Detects the multiplayer mod and disables itself on the client in multiplayer games.
 
@@ -183,6 +183,8 @@ Legend:
 | Auto Mine | aedenthorn | <= 0.2.2 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/20) | ⛔ <sup>5</sup> |
 | Better Meteorites | aedenthorn | <= 0.1.1 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/4) | ⛔ <sup>6</sup> |
 | Craft from Containers | aedenthorn | <= 0.3.2 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/9) | ⛔ <sup>7</sup> |
+| Spawn Objects | aedenthron | <= 0.3.0 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/12) | ⛔ <sup>8</sup> |
+| Storage Customization | aedenthorn | <= 0.3.2 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/8) | ⛔ <sup>9</sup> |
 
 - <sup>1</sup> May work when the **(Cheat) Machine Remote Deposit** mod of mine is also installed.
 - <sup>2</sup> Runs with its own state and bypasses the vanilla day-night cycle. 
@@ -191,6 +193,8 @@ Legend:
 - <sup>5</sup> Creates objects on the client (`CheckForNearbyMinables`).
 - <sup>6</sup> Very likely conflicting overrides (`Asteroid_CreateImpact_Patch`).
 - <sup>7</sup> Conflicting overrides; the host has to deduce materials.
+- <sup>8</sup> Creates objects on the client (`WorldObjectsHandler.CreateXXX` use).
+- <sup>9</sup> Modifies inventory size on the client, patches equipment change callbacks (not used on client).
 
 ## Unknown
 
