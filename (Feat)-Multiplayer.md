@@ -169,6 +169,8 @@ Legend:
 | Fix Units | CarlKenner | 0.0.1 | [Link](https://github.com/CarlKenner/planetcrafter-mods/releases/latest) | 🆗 |
 | Discord Presence | Ludeo | 1.0.0 | [Discord.Presence.zip](https://github.com/Ludeo/PlanetCrafterMods/releases/tag/v2) | 🆗 |
 | Terraformation Details Overlay | Ludeo | 1.0.0 | [Terraformation.Details.Overlay.zip](https://github.com/Ludeo/PlanetCrafterMods/releases/tag/v2) | 🆗 |
+| Craft The Planet! | doublestop | 0.0.2 | [CraftThePlanet-0.0.2.zip](https://github.com/doublestop/planetcrafter-mods/releases/tag/All_Mods_v5) | 🆗 |
+| Compass Always Visible | doublestop | 0.0.1 | [CompassAlwaysVisible-0.0.1.zip](https://github.com/doublestop/planetcrafter-mods/releases/tag/All_Mods_v5) | 🆗 |
 
 - <sup>1</sup> Detects the multiplayer mod and disables itself on the client in multiplayer games.
 
