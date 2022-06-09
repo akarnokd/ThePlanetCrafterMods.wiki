@@ -55,7 +55,7 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 
 # Features
 
-👍 These should work
+### 👍 These should work
 
 - Host a co-op world by using one of the (existing or new) saves.
 - Join a co-op world.
@@ -94,11 +94,11 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - See each other's flashlights
 - Terrain greening upon joining the host
 
-⚠️ These may not work properly
+### ⚠️ These may not work properly
 
 - Story events (should trigger meteor events, but never got that far in testing).
 
-⛔ These don't work properly or at all (but I know about them)
+### ⛔ These don't work properly or at all (but I know about them)
 
 - No jetpack effects
 - Asteroid rocks not in sync or not visible
@@ -127,6 +127,7 @@ Legend:
 | [(Cheat) Auto Consume](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-auto-consume-oxygen-water-food) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(Cheat) Inventory Stacking](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-inventory-stacking) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 Install for both host & client |
 | [(Fix) International Loading](https://github.com/akarnokd/ThePlanetCrafterMods#fix-international-loading) | 😊 | latest |[File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
+| [(Misc) Plugin Update Checker](https://github.com/akarnokd/ThePlanetCrafterMods/wiki/(Misc)-Plugin-Update-Checker) | 😊 | latest |[File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Hungarian Translation](https://github.com/akarnokd/ThePlanetCrafterMods#ui-hungarian-translation) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Show Consumable Counts](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-consumable-counts) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Show MultiTool Mode](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-multitool-mode) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
@@ -158,6 +159,11 @@ Anything not listed in the previous two sections not yet tested with this mod.
 | [*](https://github.com/akarnokd/ThePlanetCrafterMods#mods) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | ⚠️ not tried them yet |
 
 # Future plans
+
+I haven't decided about these yet.
+
+- Ingame chat.
+- Emotes.
 
 # FAQ
 
