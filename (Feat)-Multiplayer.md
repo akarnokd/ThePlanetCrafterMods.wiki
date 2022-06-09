@@ -164,6 +164,7 @@ I haven't decided about these yet.
 
 - Ingame chat.
 - Emotes.
+- Expose message sending and receiving via API to mods.
 
 # FAQ
 
