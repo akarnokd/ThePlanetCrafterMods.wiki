@@ -232,3 +232,67 @@ We don't have a full player model and I couldn't get anything other than these f
 
 There could be a problem reaching your nearby router or NAT device, it doesn't support UPnP, or you are not behind NAT/router.
 If your router does support UPnP, you may need to manually add port mapping in the device's setup.
+
+# API
+
+The mod specifies a public API that can be used for 
+- detecting the current mode (singleplayer or multiplayer),
+- creating and processing custom messages.
+
+They are defined as delegate fields on the `FeatMultiplayer.Plugin` class to avoid paying the cost of reflective method calls for softly-depending mods.
+
+Also the delegates use standard types only so that other mods don't have to depend on the binary/dll of the multiplayer mod for custom types.
+
+## Accessing the API
+
+First of all, a third party mod should define a (soft) dependency on this mod via the `BepInDepencency` annotation:
+
+```cs
+using BepInEx;
+
+[BepInDependency(modFeatMultiplayerGuid, BepInDependency.DependencyFlags.SoftDependency)]
+class SomePlugin : BaseUnityPlugin {
+
+    const string modFeatMultiplayerGuid = "akarnokd.theplanetcraftermods.featmultiplayer";
+
+}
+```
+*(I recommend using a `const string` for this as we'll need the mod's Guid next.)*
+
+Next, in preferably the `Awake` method, locate the the multiplayer mod's plugin object, and read off the fields starting with `api`.
+
+```cs
+using BepInEx.Bootstrap;
+
+private void Awake() 
+{
+
+    if (Chainloader.PluginInfos.TryGetValue(modFeatMultiplayerGuid, out BepInEx.PluginInfo pi)) {
+
+        Func<string> apiGetMultiplayerMode = GetApi(pi, "apiGetMultiplayerMode");
+
+        Func<string, int> apiCountByGroupId = GetApi(pi, "apiCountByGroupId")
+
+        Action<Func<int, string, ConcurrentQueue<object>, bool>> apiAddMessageParser
+              = GetApi(pi, "apiAddMessageParser")
+
+        Action<Func<object, bool>> apiAddMessageReceiver
+              = GetApi(pi, "apiAddMessageReceiver")
+
+        Action<int, object> apiSend = GetApi(pi, "apiSend")
+
+        Action<int> apiSignal = GetApi(pi, "apiSignal")
+
+        Action<int, WorldObject> apiSendWorldObject = GetApi(pi, "apiSendWorldObject")
+
+   }   
+
+   static T GetApi<T>(BepInEx.PluginInfo pi, string name) 
+   {
+        return (T)AccessTools.Field(pi.Instance.GetType(), name).GetValue(null);
+   }
+}
+```
+
+Of course, put the values into a (static) field inside your plugin.
+
