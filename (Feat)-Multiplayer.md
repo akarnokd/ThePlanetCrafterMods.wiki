@@ -134,7 +134,7 @@ See the sections below for working, non-working and unknown mods.
 - https://planet-crafter.fandom.com/wiki/Modding#Current_Mods
 - https://www.nexusmods.com/planetcrafter/mods/
 
-## Working mods
+## Compatible mods
 
 Legend:
 - 🌵 works, but some action needs to be taken
@@ -153,10 +153,14 @@ Legend:
 | [(UI) Show MultiTool Mode](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-multitool-mode) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Show Player Inventory Counts](https://github.com/akarnokd/ThePlanetCrafterMods#ui-player-inventory-counts) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Sort Saves](https://github.com/akarnokd/ThePlanetCrafterMods#ui-sort-saves) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
+| Asteroid Tweaks | Lathrey | 2.1.0 | [Lathrey-AsteroidTweaks.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.1.0) | 🌵 Install for both host & client |
+| Auto Move | Lathrey | 2.5.0 | [Lathrey-AutoMove.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.5.0) | 🆗 |
+| Improve Performance | Lathrey | 2.5.0 | [Lathrey-ImprovePerformance.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.5.0) | 🆗 |
+| Toggle Fog | Lathrey | 2.5.0 | [Lathrey-ToggleFog.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.5.0) | 🆗 |
 
 - <sup>1</sup> Detects the multiplayer mod and disables itself on the client in multiplayer games.
 
-## Not working mods
+## Incompatible mods
 
 Legend:
 - 🌵 doesn't work on its own but there might be a workaround
@@ -166,9 +170,13 @@ Legend:
 |---|---|---|---|---|
 | OreExtractorTweaks | Lathrey | <= 2.1.0 | [Lathrey-OreExtractorTweaks.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.1.0) | 🌵 Conflicting on its own<sup>1</sup> |
 | Day Night Cycle Tweaks | Lathrey | <= 2.1.0 | [Lathrey-DayNightCycleTweaks.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.1.0) | ⛔ <sup>2</sup> |
+| Creative Mode | skrwoor | <= 0.0.0.3 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/2) | 🌵 <sup>3</sup> |
+| Mobile Crafter | skrwoor | <= 0.0.0.1 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/3) | ⛔ <sup>4</sup> |
 
 - <sup>1</sup> May work when the **(Cheat) Machine Remote Deposit** mod of mine is also installed.
 - <sup>2</sup> Runs with its own state and bypasses the vanilla day-night cycle. 
+- <sup>3</sup> Dying on the client may not work properly, free crafting might not work.
+- <sup>4</sup> Conflicting overrides (`TryToCraftInWorld`, `AddItemInEquipment`, `RemoveItemFromEquipment`)
 
 ## Unknown
 
