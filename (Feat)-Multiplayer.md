@@ -302,3 +302,91 @@ private void Awake()
 
 Of course, put the values into a (static) field inside your plugin.
 
+## API details
+
+### apiGetMultiplayerMode
+
+Returns the current mode in string format: `MainMenu`, `SinglePlayer`, `CoopHost` or `CoopClient`.
+
+Usage suggestion: call it in patched methods to check if multiplayer-specific behavior is necessary.
+
+```cs
+switch (apiGetMultiplayerMode()) 
+{
+    case "CoopHost": 
+    {
+        // Custom host behavior
+        break;
+    }
+    case "CoopClient":
+    {
+        // Custom client behavior
+        break;
+    }
+}
+```
+
+### apiCountByGroupId
+
+Returns the count of existing `WorldObject` under a specific group identifier string.
+
+This is more effective than counting them via `WorldObjectsHandler.GetAllWorldObjects()` as
+the multiplayer mod already tracks these counts.
+
+```cs
+int biomassRockets = apiCountByGroupId("RocketBiomass1");
+```
+
+### apiAddMessageParser
+
+Registers a `Func` object that will be called when a non-standard message is parsed for a client on the **background thread**.
+
+This function will receive the client identifier, the raw message string and a queue to talk to the UI thread. The function
+should return true if it successfully identified and parsed the message so no other parsers need to be tried.
+
+```cs
+// register the method
+apiAddMessageParser(ParseMyMessage);
+
+// the custom object parsed
+class MyMessage {
+    int clientId;
+    string content;
+}
+
+// the parser
+static bool ParseMyMessage(int clientId, string str, ConcurrentQueue<object> queue) {
+    if (str.StartsWith("MyMessage=")) 
+    {
+        queue.Enqueue(new MyMessage() 
+        {
+            clientId = clientId,
+            content = str.Substring(10)
+        });
+        return true;
+    }
+    return false;
+}
+```
+
+### apiAddMessageReceiver
+
+Registers a `Func` that will receive the non-standard parsed message object and perform the necessary actions on the **UI thread**.
+
+This function will receive the parsed message object and should return true if it successfully processed the message.
+
+```cs
+// register the method
+apiAddMessageReceiver(ReceiveMyMessage);
+
+// the receiver
+static bool ReceiveMyMessage(object obj)
+{
+    if (obj is MyMessage myMessage) {
+        MijuTools.Managers.GetManager<BaseHudHandler>()
+            .DisplayCursorText("", 3f, myMessage.content);
+        return true;
+    }
+    return false;
+}
+```
