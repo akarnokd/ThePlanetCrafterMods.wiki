@@ -274,22 +274,28 @@ private void Awake()
 
         Func<string> apiGetMultiplayerMode = GetApi(pi, "apiGetMultiplayerMode");
 
-        Func<string, int> apiCountByGroupId = GetApi(pi, "apiCountByGroupId")
+        Func<string, int> apiCountByGroupId = GetApi(pi, "apiCountByGroupId");
 
         Action<Func<int, string, ConcurrentQueue<object>, bool>> apiAddMessageParser
-              = GetApi(pi, "apiAddMessageParser")
+              = GetApi(pi, "apiAddMessageParser");
 
         Action<Func<object, bool>> apiAddMessageReceiver
-              = GetApi(pi, "apiAddMessageReceiver")
+              = GetApi(pi, "apiAddMessageReceiver");
 
-        Action<int, object> apiSend = GetApi(pi, "apiSend")
+        Action<int, object> apiSend = GetApi(pi, "apiSend");
 
-        Action<int> apiSignal = GetApi(pi, "apiSignal")
+        Action<int> apiSignal = GetApi(pi, "apiSignal");
 
-        Action<int, WorldObject> apiSendWorldObject = GetApi(pi, "apiSendWorldObject")
+        Action<int, WorldObject> apiSendWorldObject = GetApi(pi, "apiSendWorldObject");
 
         Action<object, Action<object>> apiSuppressInventoryChangeWhile
-              = GetApi(pi, "apiSuppressInventoryChangeWhile")
+              = GetApi(pi, "apiSuppressInventoryChangeWhile");
+
+        Func<int, Inventory> apiGetClientBackpack
+              = GetApi(pi, "apiGetClientBackpack");
+
+        Func<int, Inventory> apiGetClientEquipment
+              = GetApi(pi, "apiGetClientEquipment");
     }   
 
     // For convenience
@@ -473,11 +479,11 @@ Allows performing an action and not send out the related inventory change messag
 It takes an object and an action, which will receive the former object when executing.
 
 ```cs
-Inventory inv = InventoriesHandler.GetInventoryViaId(1);
+Inventory inventory = InventoriesHandler.GetInventoryById(1);
 apiSuppressInventoryChangeWhile(inventory, AddToInventory);
-```
 
-static void AddToInventory(object inv) {
+static void AddToInventory(object inv) 
+{
     var inventory = inv as Inventory;
 
     Group group = GroupsHandler.GetGroupViaId("Iron");
@@ -485,5 +491,41 @@ static void AddToInventory(object inv) {
     apiSendWorldObject(wo);
 
     inventory.AddItem(wo);
+}
+```
+
+### apiGetClientBackpack
+
+On the host, it returns the given client's shadow backpack inventory, or `null` if not present.
+
+Use it to put items into the client's inventory.
+
+🚫 Multi-client is currently not supported so the clientId parameter is ignored.
+
+```cs
+Inventory inv = apiGetClientBackpack(1);
+if (inv != null) 
+{
+    apiSuppressInventoryChangeWhile(inventory, AddToInventory);
+}
+```
+
+### apiGetClientEquipment
+
+On the host, it returns the given client's shadow equipment inventory, or `null` if not present.
+
+Use it to put equipment into the client's equipment slots.
+
+🚫 Multi-client is currently not supported so the clientId parameter is ignored.
+
+```cs
+Inventory inv = apiGetClientEquipment(1);
+if (inv != null) 
+{
+    Group group = GroupsHandler.GetGroupViaId("Backpack1");
+    WorldObject wo = WorldObjectsHandler.CreateNewWorldObject(group, 0);
+    apiSendWorldObject(wo);
+
+    inv.AddItem(wo);
 }
 ```
