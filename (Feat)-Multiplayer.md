@@ -158,7 +158,7 @@ Legend:
 | Disable Build Constraints | Lathrey | 2.5.0 | [Lathrey-DisableBuildConstraints.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.5.0) | 🆗 |
 | Improve Performance | Lathrey | 2.5.0 | [Lathrey-ImprovePerformance.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.5.0) | 🆗 |
 | Toggle Fog | Lathrey | 2.5.0 | [Lathrey-ToggleFog.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.5.0) | 🆗 |
-
+| Better Jetpack | aedenthorn | 0.1.1 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/5/) | 🆗 |
 
 - <sup>1</sup> Detects the multiplayer mod and disables itself on the client in multiplayer games.
 
@@ -174,11 +174,17 @@ Legend:
 | Day Night Cycle Tweaks | Lathrey | <= 2.1.0 | [Lathrey-DayNightCycleTweaks.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.1.0) | ⛔ <sup>2</sup> |
 | Creative Mode | skrwoor | <= 0.0.0.3 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/2) | 🌵 <sup>3</sup> |
 | Mobile Crafter | skrwoor | <= 0.0.0.1 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/3) | ⛔ <sup>4</sup> |
+| Auto Mine | aedenthorn | <= 0.2.2 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/20) | ⛔ <sup>5</sup> |
+| Better Meteorites | aedenthorn | <= 0.1.1 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/4) | ⛔ <sup>6</sup> |
+| Craft from Containers | aedenthorn | <= 0.3.2 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/9) | ⛔ <sup>7</sup> |
 
 - <sup>1</sup> May work when the **(Cheat) Machine Remote Deposit** mod of mine is also installed.
 - <sup>2</sup> Runs with its own state and bypasses the vanilla day-night cycle. 
 - <sup>3</sup> Dying on the client may not work properly, free crafting might not work.
-- <sup>4</sup> Conflicting overrides (`TryToCraftInWorld`, `AddItemInEquipment`, `RemoveItemFromEquipment`)
+- <sup>4</sup> Conflicting overrides (`TryToCraftInWorld`, `AddItemInEquipment`, `RemoveItemFromEquipment`).
+- <sup>5</sup> Creates objects on the client (`CheckForNearbyMinables`).
+- <sup>6</sup> Very likely conflicting overrides (`Asteroid_CreateImpact_Patch`).
+- <sup>7</sup> Conflicting overrides; the host has to deduce materials.
 
 ## Unknown
 
