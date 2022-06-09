@@ -342,7 +342,7 @@ int biomassRockets = apiCountByGroupId("RocketBiomass1");
 Registers a `Func` object that will be called when a non-standard message is parsed for a client on the **background thread**.
 
 This function will receive the client identifier, the raw message string and a queue to talk to the UI thread. The function
-should return true if it successfully identified and parsed the message so no other parsers need to be tried.
+should return `true` if it successfully identified and parsed the message so no other parsers need to be tried.
 
 ```cs
 // register the method
@@ -373,7 +373,7 @@ static bool ParseMyMessage(int clientId, string str, ConcurrentQueue<object> que
 
 Registers a `Func` that will receive the non-standard parsed message object and perform the necessary actions on the **UI thread**.
 
-This function will receive the parsed message object and should return true if it successfully processed the message.
+This function will receive the parsed message object and should return `true` if it successfully processed the message.
 
 ```cs
 // register the method
@@ -388,5 +388,100 @@ static bool ReceiveMyMessage(object obj)
         return true;
     }
     return false;
+}
+```
+
+### apiSend
+
+Queues up an object to be sent to a particular or all clients. 
+
+The object should implement `ToString` in a way that can be identified by a parser on the other side.
+
+:warning: The only requirement is that the string returned by `ToString` does not accidentally 
+contain the newline `\n` character as it is used to identify the boundaries of messages.
+
+:information_source: In `CoopClient` mode, the `clientId` parameter should be zero, indicating the target is
+the host. In `CoopHost` mode, a `clientId` of zero means broadcast to all clients; non-zero targets a specific
+client.
+
+🚫 Multi-client is currently not supported so the clientId parameter is ignored.
+
+:information_source: The string conversion will happen on the **background thread**.
+
+:information_source: The message is only queued and may not be sent immediately. Use the `apiSignal` to
+send it out over the network immediately.
+
+:information_source: To send a `WorldObject`, use `apiSendWorldObject`.
+
+```cs
+
+int clientId = 0; // all clients or to the host.
+apiSend(clientId, new MyMessageToSend() { content = "Hello world!" });
+
+class MyMessageToSend {
+    string content;
+    public override string ToString()
+    {
+        return "MyMessage=" + content + "\n";
+    }
+}
+```
+
+You can also create the string upfront and send it directly:
+
+```cs
+apiSend(0, "MyMessage=Hello World!\n");
+```
+
+### apiSignal
+
+Signals the network stack to send out any queued-up messages immediately.
+
+Usually this should be called right after an `apiSend` call.
+
+🚫 Multi-client is currently not supported so the clientId parameter is ignored.
+
+```cs
+apiSend(0, "MyMessage=Hello World!\n");
+
+apiSignal(0);
+```
+
+### apiSendWorldObject
+
+Sends a `WorldObject` out immediately to the target client.
+
+🚫 Multi-client is currently not supported so the clientId parameter is ignored.
+
+:information_source: there is no need to call `apiSignal` after this method.
+
+```cs
+using SpaceCraft;
+
+Group group = GroupsHandler.GetGroupViaId("Iron");
+WorldObject wo = WorldObjectsHandler.CreateNewWorldObject(group, 0);
+
+apiSendWorldObject(wo);
+```
+
+### apiSuppressInventoryChangeWhile
+
+Allows performing an action and not send out the related inventory change messages.
+
+It takes an object and an action, which will receive the former object when executing.
+
+```cs
+Inventory inv = InventoriesHandler.GetInventoryViaId(1);
+apiSuppressInventoryChangeWhile(inventory, AddToInventory);
+```
+
+static void AddToInventory(object inv) {
+    var inventory = inv as Inventory;
+
+    Group group = GroupsHandler.GetGroupViaId("Iron");
+    WorldObject wo = WorldObjectsHandler.CreateNewWorldObject(group, 0);
+    apiSendWorldObject(wo);
+
+    inventory.AddItem(wo);
 }
 ```
