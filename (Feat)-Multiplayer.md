@@ -113,6 +113,8 @@ Toggle health/food/water drain (both sides).
 - Story elements (messages)
 - See each other's flashlights
 - Terrain greening upon joining the host
+- Shredding items
+- Recycling items
 
 ### ⚠️ These may not work properly
 
