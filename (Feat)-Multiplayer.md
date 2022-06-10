@@ -248,6 +248,25 @@ Also the delegates use standard types only so that other mods don't have to depe
 
 First of all, a third party mod should define a (soft) dependency on this mod via the `BepInDepencency` annotation:
 
+
+### Via a helper class
+
+[FeatMultiplayerApi.cs](https://github.com/akarnokd/ThePlanetCrafterMods/blob/main/FeatMultiplayer/FeatMultiplayerApi.cs)
+
+I recommend taking the class by source and using it in your project so it doesn't need a hard dependency on the multiplayer mod's dll.
+
+```cs
+FeatMultiplayerApi mApi = FeatMultiplayerApi.Create();
+
+if (mApi.IsAvailable()) {
+    Logger.LogInfo("Multiplayer mod found!");
+
+    Logger.LogInfo("Current state: " + mApi.GetState());
+}
+```
+
+### Manually
+
 ```cs
 using BepInEx;
 
