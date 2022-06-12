@@ -113,7 +113,6 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 
 - No jetpack effects
 - Asteroid rocks not in sync or not visible
-- Door animation when both players move around it
 - Sky backdrop sync (moons can look out of phase)
 
 # Mod compatibility
