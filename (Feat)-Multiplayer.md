@@ -115,12 +115,14 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Asteroid rocks not in sync or not visible
 - Sky backdrop sync (moons can look out of phase)
 
+:eyes: See also: [known issues](https://github.com/akarnokd/ThePlanetCrafterMods/issues/9).
+
 # Mod compatibility
 
 Depending on what other mods do to the game, some of them may or may not work properly, at all, or even break this mod.
 See the sections below for working, non-working and unknown mods.
 
-ℹ️ All sorts of mods can be found here:
+:information_source: All sorts of mods can be found here:
 - https://planet-crafter.fandom.com/wiki/Modding#Current_Mods
 - https://www.nexusmods.com/planetcrafter/mods/
 
