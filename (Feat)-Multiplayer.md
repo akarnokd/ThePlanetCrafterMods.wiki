@@ -104,6 +104,7 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 - Terrain greening upon joining the host
 - Shredding items
 - Recycling items
+- DNA Manipulator
 
 ### ⚠️ These may not work properly
 
