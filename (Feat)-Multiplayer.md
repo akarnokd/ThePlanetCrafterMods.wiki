@@ -55,12 +55,14 @@ The configuration file is in `BepInEx\config\akarnokd.theplanetcraftermods.featm
 
 # Keyboard shortcuts
 
+The following shortcuts work only when the player is not in an UI window and also holds the *Accessibility Key* (default CTRL, vanilla settings):
+
 | Shortcut | Description |
 |---|---|
-|<kbd>T</kbd> | Teleport to the other player (both sides). |
-|<kbd>I</kbd> | Spawn chests with all sorts of items on the host. |
-|<kbd>P</kbd> | Trigger all kinds of meteor events on the host (one after the other). |
-|<kbd>H</kbd> | Toggle health/food/water drain (both sides). |
+|<kbd>CTRL+T</kbd> | Teleport to the other player (both sides). |
+|<kbd>CTRL+I</kbd> | Spawn chests with all sorts of items on the host. |
+|<kbd>CTRL+P</kbd> | Trigger all kinds of meteor events on the host (one after the other). |
+|<kbd>CTRL+H</kbd> | Toggle health/food/water drain (both sides). |
 
 # Features
 
