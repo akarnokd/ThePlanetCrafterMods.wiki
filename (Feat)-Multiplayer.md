@@ -9,7 +9,9 @@ Currently, this means the ability to play a world (new or existing save) by two 
 # Installation
 
 - Install [BepInEx](https://planet-crafter.fandom.com/wiki/Modding#Using_Mods).
-- Download the `akarnokd-FeatMultiplayer.zip` for both the host and client.
+- :arrow_down_small: Download the `akarnokd-FeatMultiplayer.zip` for both the host and client.
+  - From NexusMods: https://www.nexusmods.com/planetcrafter/mods/29
+  - From releases: https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest
 - Extract the zip into the `BepInEx\plugins` directory. 
   - Please keep the folder inside the zip so you'll end up with `BepInEx\plugins\akarnokd - (Feat) Multiplayer`
 - Ask the host for its IP address.
