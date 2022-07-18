@@ -184,7 +184,7 @@ Legend:
 
 |Mod name|Author|Version|Link|Status|
 |---|---|---|---|---|
-| OreExtractorTweaks | Lathrey | <= 2.1.0 | [Lathrey-OreExtractorTweaks.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.1.0) | 🌵 Conflicting on its own<sup>1</sup> |
+| OreExtractorTweaks | Lathrey | <= 2.1.0 | [Lathrey-OreExtractorTweaks.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.1.0) | 🌵 <sup>1</sup> |
 | Day Night Cycle Tweaks | Lathrey | <= 2.1.0 | [Lathrey-DayNightCycleTweaks.dll](https://github.com/TysonCodes/PlanetCrafterPlugins/releases/tag/v2.1.0) | ⛔ <sup>2</sup> |
 | Creative Mode | skrwoor | <= 0.0.0.3 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/2) | 🌵 <sup>3</sup> |
 | Mobile Crafter | skrwoor | <= 0.0.0.1 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/3) | ⛔ <sup>4</sup> |
