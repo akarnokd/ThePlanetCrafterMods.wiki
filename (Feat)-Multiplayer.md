@@ -109,10 +109,13 @@ The following shortcuts work only when the player is not in an UI window and als
 - Shredding items
 - Recycling items
 - DNA Manipulator
+- Picking up larvae
 
 ### ⚠️ These may not work properly
 
 - Story events (should trigger meteor events, but never got that far in testing).
+- Spawning of special larvae
+- The new machines of 0.5.005 (I can't even name them, sorry).
 
 ### ⛔ These don't work properly or at all (but I know about them)
 
