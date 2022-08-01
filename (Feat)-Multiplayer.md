@@ -146,6 +146,7 @@ Legend:
 | [(Cheat) Asteroid Landing Position Override](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-asteroid-landing-position-override) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 <sup>1</sup> |
 | [(Cheat) Auto Consume](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-auto-consume-oxygen-water-food) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(Cheat) Inventory Stacking](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-inventory-stacking) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>2</sup> |
+| [(Cheat) Highlight Nearby Resources](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-highlight-nearby-resources) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(Fix) International Loading](https://github.com/akarnokd/ThePlanetCrafterMods#fix-international-loading) | 😊 | latest |[File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(Misc) Plugin Update Checker](https://github.com/akarnokd/ThePlanetCrafterMods/wiki/(Misc)-Plugin-Update-Checker) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(Save) Automatic Save](https://github.com/akarnokd/ThePlanetCrafterMods#save-auto-save) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) |🌵 <sup>1</sup> |
