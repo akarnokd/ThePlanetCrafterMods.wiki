@@ -149,6 +149,7 @@ Legend:
 | [(Cheat) Inventory Stacking](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-inventory-stacking) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>2</sup> |
 | [(Cheat) Highlight Nearby Resources](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-highlight-nearby-resources) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(Fix) International Loading](https://github.com/akarnokd/ThePlanetCrafterMods#fix-international-loading) | 😊 | latest |[File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
+| [(Feat) Space Cows](https://github.com/akarnokd/ThePlanetCrafterMods#feat-space-cows) | 😊 | latest |[File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>2</sup> |
 | [(Misc) Plugin Update Checker](https://github.com/akarnokd/ThePlanetCrafterMods/wiki/(Misc)-Plugin-Update-Checker) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(Save) Automatic Save](https://github.com/akarnokd/ThePlanetCrafterMods#save-auto-save) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) |🌵 <sup>1</sup> |
 | [(UI) Custom Inventory Sort All](https://github.com/akarnokd/ThePlanetCrafterMods#ui-customize-inventory-sort-order) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>2</sup> |
