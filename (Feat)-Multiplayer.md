@@ -148,6 +148,7 @@ Legend:
 | [(Cheat) Auto Launch Rockets](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-auto-launch-rockets) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 <sup>1</sup> |
 | [(Cheat) Inventory Stacking](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-inventory-stacking) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>2</sup> |
 | [(Cheat) Highlight Nearby Resources](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-highlight-nearby-resources) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
+| [(Cheat) Teleport To Nearest Minable](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-teleport-to-nearest-minable) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>2</sup> |
 | [(Fix) International Loading](https://github.com/akarnokd/ThePlanetCrafterMods#fix-international-loading) | 😊 | latest |[File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(Feat) Space Cows](https://github.com/akarnokd/ThePlanetCrafterMods#feat-space-cows) | 😊 | latest |[File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>2</sup> |
 | [(Misc) Plugin Update Checker](https://github.com/akarnokd/ThePlanetCrafterMods/wiki/(Misc)-Plugin-Update-Checker) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
