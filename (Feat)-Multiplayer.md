@@ -4,7 +4,7 @@ This page documents the **(Feat) Multiplayer** mod.
 
 This mod adds (some level of) multiplayer support to *The Planet Crafter*. 
 
-Currently, this means the ability to play a world (new or existing save) by two players (host, client).
+Currently, this means the ability to play a world (new or existing save) by two or more players (host, clients).
 
 # Installation
 
@@ -71,7 +71,7 @@ The following shortcuts work only when the player is not in an UI window and als
 ### 👍 These should work
 
 - Host a co-op world by using one of the (existing or new) saves.
-- Join a co-op world.
+- Join a co-op world (up to 25 players, limited to 8 by default).
 - The host world remembers the backpack and equipment of the client.
 - See each other on the screen as Astronaut Avatar.
 - See each other move around.
@@ -234,11 +234,11 @@ I haven't decided about these yet.
 
 ### Can more than one client join?
 
-No.
+Yes.
 
 ### Will the mod support more than one client?
 
-Maybe.
+It does as of version 0.2.0.0
 
 ### Why does the other player look like that?
 
