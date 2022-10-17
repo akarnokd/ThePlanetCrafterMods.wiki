@@ -46,7 +46,7 @@ The game and this mod creates log files in the game's save directory:
 `%USERPROFILE%\AppData\LocalLow\MijuGames\Planet Crafter`
 
 - `Player.log` *(both sides)*
-- `Player_Client.log` *(client side only)*
+- `Player_Client_[name].log` *(client side only)*
 - `Player_Host.log` *(host side only)*
 
 When reporting issues, please post these logs and if possible, post the save of the *Host* `Survival-x.json` as well.
@@ -61,7 +61,6 @@ The following shortcuts work only when the player is not in an UI window and als
 
 | Shortcut | Description |
 |---|---|
-|<kbd>CTRL+T</kbd> | Teleport to the other player (both sides). |
 |<kbd>CTRL+I</kbd> | Spawn chests with all sorts of items on the host. |
 |<kbd>CTRL+P</kbd> | Trigger all kinds of meteor events on the host (one after the other). |
 |<kbd>CTRL+H</kbd> | Toggle health/food/water drain (both sides). |
@@ -150,12 +149,14 @@ Legend:
 | [(Cheat) Highlight Nearby Resources](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-highlight-nearby-resources) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(Cheat) Teleport To Nearest Minable](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-teleport-to-nearest-minable) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>1</sup> |
 | [(Fix) International Loading](https://github.com/akarnokd/ThePlanetCrafterMods#fix-international-loading) | 😊 | latest |[File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
+| [(Feat) Command Console](https://github.com/akarnokd/ThePlanetCrafterMods#feat-command-console) | 😊 | latest |[File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>3</sup> |
 | [(Feat) Space Cows](https://github.com/akarnokd/ThePlanetCrafterMods#feat-space-cows) | 😊 | latest |[File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>2</sup> |
 | [(Misc) Plugin Update Checker](https://github.com/akarnokd/ThePlanetCrafterMods/wiki/(Misc)-Plugin-Update-Checker) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(Save) Automatic Save](https://github.com/akarnokd/ThePlanetCrafterMods#save-auto-save) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) |🌵 <sup>1</sup> |
 | [(UI) Custom Inventory Sort All](https://github.com/akarnokd/ThePlanetCrafterMods#ui-customize-inventory-sort-order) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>2</sup> |
 | [(UI) Hungarian Translation](https://github.com/akarnokd/ThePlanetCrafterMods#ui-hungarian-translation) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Italian Translation](https://github.com/akarnokd/ThePlanetCrafterMods#ui-italian-translation) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
+| [(UI) Menu Shortcut Keys](https://github.com/akarnokd/ThePlanetCrafterMods#ui-menu-shortcut-keys) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Overview Panel](https://github.com/akarnokd/ThePlanetCrafterMods#ui-overview-panel) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Show Consumable Counts](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-consumable-counts) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Show MultiTool Mode](https://github.com/akarnokd/ThePlanetCrafterMods#ui-show-multitool-mode) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
@@ -183,6 +184,7 @@ Legend:
 
 - <sup>1</sup> Detects the multiplayer mod and disables itself on the client in multiplayer games.
 - <sup>2</sup> Install on both the host and the client.
+- <sup>3</sup> Spawning items doesn't last on the client because the host will delete such objects.
 
 ## Incompatible mods
 
