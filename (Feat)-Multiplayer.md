@@ -74,6 +74,7 @@ The following shortcuts work only when the player is not in an UI window and als
 - The host world remembers the backpack and equipment of the client.
 - See each other on the screen as Astronaut Avatar.
 - See each other move around.
+- Emote to each other.
 - Change coloring of the host and client avatars via config.
 - Sync up basic Terraformation status; i.e., grass, water shows for both players.
 - Place buildings and items, such as machines, containers, furniture, etc.
@@ -230,7 +231,6 @@ Anything not listed in the previous two sections not yet tested with this mod.
 I haven't decided about these yet.
 
 - Ingame chat.
-- Emotes.
 - Expose message sending and receiving via API to mods.
 
 # FAQ
