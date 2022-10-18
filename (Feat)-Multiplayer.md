@@ -153,6 +153,7 @@ Legend:
 | [(Feat) Space Cows](https://github.com/akarnokd/ThePlanetCrafterMods#feat-space-cows) | 😊 | latest |[File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>2</sup> |
 | [(Misc) Plugin Update Checker](https://github.com/akarnokd/ThePlanetCrafterMods/wiki/(Misc)-Plugin-Update-Checker) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(Save) Automatic Save](https://github.com/akarnokd/ThePlanetCrafterMods#save-auto-save) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) |🌵 <sup>1</sup> |
+| [(UI) Continue](https://github.com/akarnokd/ThePlanetCrafterMods#ui-continue) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Custom Inventory Sort All](https://github.com/akarnokd/ThePlanetCrafterMods#ui-customize-inventory-sort-order) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>2</sup> |
 | [(UI) Hungarian Translation](https://github.com/akarnokd/ThePlanetCrafterMods#ui-hungarian-translation) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(UI) Italian Translation](https://github.com/akarnokd/ThePlanetCrafterMods#ui-italian-translation) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
