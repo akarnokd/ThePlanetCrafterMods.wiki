@@ -147,6 +147,7 @@ Legend:
 | [(Cheat) Asteroid Landing Position Override](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-asteroid-landing-position-override) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 <sup>1</sup> |
 | [(Cheat) Auto Consume](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-auto-consume-oxygen-water-food) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(Cheat) Auto Launch Rockets](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-auto-launch-rockets) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 <sup>1</sup> |
+| [(Cheat) Auto Sequence DNA](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-auto-sequence-dna) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 <sup>1</sup> |
 | [(Cheat) Inventory Stacking](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-inventory-stacking) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>2</sup> |
 | [(Cheat) Highlight Nearby Resources](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-highlight-nearby-resources) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🆗 |
 | [(Cheat) Teleport To Nearest Minable](https://github.com/akarnokd/ThePlanetCrafterMods#cheat-teleport-to-nearest-minable) | 😊 | latest | [File](https://github.com/akarnokd/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>1</sup> |
