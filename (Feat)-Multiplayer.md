@@ -185,9 +185,10 @@ Legend:
 | Terraformation Details Overlay | Ludeo | 1.0.0 | [Terraformation.Details.Overlay.zip](https://github.com/Ludeo/PlanetCrafterMods/releases/tag/v2) | 🆗 |
 | Craft The Planet! | doublestop | 0.0.2 | [CraftThePlanet-0.0.2.zip](https://github.com/doublestop/planetcrafter-mods/releases/tag/All_Mods_v5) | 🆗 |
 | Compass Always Visible | doublestop | 0.0.1 | [CompassAlwaysVisible-0.0.1.zip](https://github.com/doublestop/planetcrafter-mods/releases/tag/All_Mods_v5) | 🆗 |
+| Custom Progress Speed | MikePdog | 1.0.1.1 | [mikeypdog-CustomProgressSpeed.zip](https://github.com/MikeyPdog/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>2</sup> |
 
 - <sup>1</sup> Detects the multiplayer mod and disables itself on the client in multiplayer games.
-- <sup>2</sup> Install on both the host and the client.
+- <sup>2</sup> Install on both the host and the client. Ensure their configs match on all sides.
 - <sup>3</sup> Spawning items doesn't last on the client because the host will delete such objects.
 
 ## Incompatible mods
