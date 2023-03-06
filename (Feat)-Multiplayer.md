@@ -62,6 +62,7 @@ The following shortcuts work only when the player is not in an UI window. Some k
 | Shortcut | Description |
 |---|---|
 |<kbd>G</kbd>| Show Emote wheel. |
+|<kbd>H</kbd>| Toggle showing the location info of other players in an overlay. |
 |<kbd>CTRL+I</kbd> | Spawn chests with all sorts of items on the host. |
 |<kbd>CTRL+P</kbd> | Trigger all kinds of meteor events on the host (one after the other). |
 |<kbd>CTRL+H</kbd> | Toggle health/food/water drain (both sides). |
