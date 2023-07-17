@@ -187,6 +187,8 @@ Legend:
 | Craft The Planet! | doublestop | 0.0.2 | [CraftThePlanet-0.0.2.zip](https://github.com/doublestop/planetcrafter-mods/releases/tag/All_Mods_v5) | 🆗 |
 | Compass Always Visible | doublestop | 0.0.1 | [CompassAlwaysVisible-0.0.1.zip](https://github.com/doublestop/planetcrafter-mods/releases/tag/All_Mods_v5) | 🆗 |
 | Custom Progress Speed | MikePdog | 1.0.1.1 | [mikeypdog-CustomProgressSpeed.zip](https://github.com/MikeyPdog/ThePlanetCrafterMods/releases/latest) | 🌵 <sup>2</sup> |
+| No Fall Damage | cisex | 1.0.0.0 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/68) | 🆗 |
+| Toggle Beacons | cisex | 1.0.0.0 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/70) | 🆗 |
 
 - <sup>1</sup> Detects the multiplayer mod and disables itself on the client in multiplayer games.
 - <sup>2</sup> Install on both the host and the client. Ensure their configs match on all sides.
@@ -210,6 +212,10 @@ Legend:
 | Spawn Objects | aedenthron | <= 0.3.0 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/12) | ⛔ <sup>8</sup> |
 | Storage Customization | aedenthorn | <= 0.3.2 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/8) | ⛔ <sup>9</sup> |
 | Shortcuts | doublestop | 0.0.5 | [Shortcuts-0.0.5.zip](https://github.com/doublestop/planetcrafter-mods/releases/tag/All_Mods_v5) | 🌵 <sup>10</sup> |
+| Always Deconstruct | cisex | 1.0.0.3 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/66) | ⛔ <sup>11</sup> |
+| Keep items on death | cisex | 1.0.0.0 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/67) | ⛔ <sup>11</sup> |
+| Set respawn point | cisex | 1.0.0.0 | [Nexus](https://www.nexusmods.com/planetcrafter/mods/69) | ⛔ <sup>11</sup> |
+ 
 
 - <sup>1</sup> May work when the **(Cheat) Machine Remote Deposit** mod of mine is also installed.
 - <sup>2</sup> Runs with its own state and bypasses the vanilla day-night cycle. 
@@ -221,6 +227,7 @@ Legend:
 - <sup>8</sup> Creates objects on the client (`WorldObjectsHandler.CreateXXX` use).
 - <sup>9</sup> Modifies inventory size on the client, patches equipment change callbacks (not used on client).
 - <sup>10</sup> Quickload borks the gamestate and network state on both host or client.
+- <sup>11</sup> Conflicting overrides.
 
 ## Unknown
 
