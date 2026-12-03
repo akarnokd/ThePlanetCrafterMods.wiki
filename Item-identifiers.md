@@ -2,7 +2,6 @@
 
 |ID|Name|Description|
 |--|--|--|
-/list-tech-names id --markdown
 |AirFilter1|Air filter|Reduces oxygen consumption depending on the level of terraformation|
 |AirPurificationMachine1|T1 Atmosphere purifier|Increases the overall purification level of the planet|
 |AirPurificationMachine2|T2 Atmosphere purifier|Increases the overall purification level of the planet|
