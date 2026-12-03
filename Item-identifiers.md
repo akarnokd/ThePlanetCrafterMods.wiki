@@ -2,68 +2,69 @@
 
 |ID|Name|Description|
 |--|--|--|
-|AirFilter1|Levegőszűrő|A terraformáltsági szint függvényében csökkenti az oxigénfogyasztást az oxigénpalackodból.|
-|AirPurificationMachine1|Légkör tisztító T1|A bolygó tisztaságát növeli|
-|AirPurificationMachine2|Légkör tisztító T2|A bolygó tisztaságát növeli|
-|AirPurificationMachine3|Légkör tisztító T3|A bolygó tisztaságát növeli|
-|AirPurificationMachine4|Légkör tisztító T4|A bolygó tisztaságát növeli|
+/list-tech-names id --markdown
+|AirFilter1|Air filter|Reduces oxygen consumption depending on the level of terraformation|
+|AirPurificationMachine1|T1 Atmosphere purifier|Increases the overall purification level of the planet|
+|AirPurificationMachine2|T2 Atmosphere purifier|Increases the overall purification level of the planet|
+|AirPurificationMachine3|T3 Atmosphere purifier|Increases the overall purification level of the planet|
+|AirPurificationMachine4|T4 Atmosphere purifier|Increases the overall purification level of the planet|
 |Algae1Growable|Algae1Growable||
-|Algae1Seed|Alga||
-|AlgaeGenerator1|Algatermesztő T1|Algát növeszt a vízfelület alatt. Növeli a biomassza-keletkezés sebességét. Helyezd vízfelszínre.|
-|AlgaeGenerator2|Algatermesztő T2|Algát növeszt a vízfelület alatt. Növeli a biomassza-keletkezés sebességét. Helyezd vízfelszínre.|
-|Alloy|Szuperötvözet|Csúcstechnológiákban használható|
-|Aluminium|Alumínium||
-|Amber|Borostyán||
-|AmphibiansFarm1|Kétéltűek farm|Helyezz bele békapetét, hogy békákat tenyéssz|
-|AnimalBones|Ősi állatcsontok|Helyezd be ezt egy genetikai kivonóba egy új állatfaj jellemvonásának kinyeréséhez|
-|AnimalEffigie1|Állatfigura : Sharky||
-|AnimalEffigie10|Állatfigura : Smilorex||
-|AnimalEffigie11|Állatfigura : Myrphos||
-|AnimalEffigie2|Állatfigura : Allyca||
-|AnimalEffigie3|Állatfigura : Tilopina||
-|AnimalEffigie4|Állatfigura : Snoober||
-|AnimalEffigie5|Állatfigura : Muthus||
-|AnimalEffigie6|Állatfigura : Hydrequus||
-|AnimalEffigie7|Állatfigura : Arbatillo||
-|AnimalEffigie8|Állatfigura : Carachnid||
-|AnimalEffigie9|Állatfigura : Doggox||
-|AnimalFeeder1|Etető|Helyezz be ételt az állatok etetéséhez|
-|AnimalFood1|Állateledel T1|Az ezzel etetett állatok terraformálási hozzájárulása megváltozik.|
-|AnimalFood2|Állateledel T2|Az ezzel etetett állatok terraformálási hozzájárulása megváltozik.|
-|AnimalFood3|Állateledel T3|Az ezzel etetett állatok terraformálási hozzájárulása megváltozik.|
-|AnimalShelter1|Állatmenedék|Helyezz bele állati DNS-t az állatok ívásához|
-|AntiToxinsExplosive1|Toxikus ragacs eltávolító robbanószer T1|Használd egy nagyobb terület toxikus ragacsának eltávolításához|
-|AntiToxinsExplosive2|Toxikus ragacs eltávolító robbanószer T2|Használd egy nagyobb terület toxikus ragacsának eltávolításához|
-|Aquarium1|Akvárium T1|Állatokat tenyészt|
-|Aquarium2|Akvárium T2|Állatokat tenyészt|
-|AquariumTube1|Akváriumcső||
-|ArcadeMachine1|Árkád gép||
-|Arch1|Fémboltív||
-|astrofood|Űr-ételcsomag|Visszatölti az életerődet|
-|astrofood2|Jó minőségű étel|Sok életerőt ad|
-|AutoCrafter1|Automata Gyártó|A kiválasztott termékreceptet automatikusan legyártja, amennyiben a nyersanyagok/komponensek megtalálhatók a közelben lévő tárolókban vagy közvetlenül a világban.|
-|Backpack1|Hátizsák T1|Növeli a személyes tárhelyedet|
-|Backpack2|Hátizsák T2|Növeli a személyes tárhelyedet|
-|Backpack3|Hátizsák T3|Növeli a személyes tárhelyedet|
-|Backpack4|Hátizsák T4|Növeli a személyes tárhelyedet|
-|Backpack5|Hátizsák T5|Növeli a személyes tárhelyedet|
-|Backpack6|Hátizsák T6|Növeli a személyes tárhelyedet|
-|Backpack7|Hátizsák T7|Növeli a személyes tárhelyedet|
-|Bacteria1|Baktérium tenyészet||
-|BalzarQuartz|Blazár Kvarc|Tetemes mennyiségű energiát tároló kvarc|
-|Bauxite|Bauxit|Helyezd bele egy Érczúzóba a ritka ércek kinyeréséhez|
-|Beacon|Helyzetjelző|Segít eligazodni a bolygón|
-|BedDouble|Dupla ágy||
-|BedDoubleColored|Színezhető ágy|Kattints az ágyra a szín megváltoztatásához|
-|BedSimple|Ágy|Egyszemélyes ágy. Aludhatsz benne és mentheted az elődehaladásodat.|
+|Algae1Seed|Algae||
+|AlgaeGenerator1|T1 Algae Generator|Grows underwater algae. Generates Biomass. Place on a water surface|
+|AlgaeGenerator2|T2 Algae Generator|Grows underwater algae. Generates Biomass. Place on a water surface|
+|Alloy|Super Alloy|Used for advanced technology|
+|Aluminium|Aluminum||
+|Amber|Amber||
+|AmphibiansFarm1|Amphibian farm|Insert frog eggs to create frogs|
+|AnimalBones|Ancient animal bones|Insert this in a genetic extractor to get a new animal species genetic trait|
+|AnimalEffigie1|Animal Effigy : Sharky||
+|AnimalEffigie10|Animal Effigy : Smilorex||
+|AnimalEffigie11|Animal Effigy : Myrphos||
+|AnimalEffigie2|Animal Effigy : Allyca||
+|AnimalEffigie3|Animal Effigy : Tilopina||
+|AnimalEffigie4|Animal Effigy : Snoober||
+|AnimalEffigie5|Animal Effigy : Muthus||
+|AnimalEffigie6|Animal Effigy : Hydrequus||
+|AnimalEffigie7|Animal Effigy : Arbatillo||
+|AnimalEffigie8|Animal Effigy : Carachnid||
+|AnimalEffigie9|Animal Effigy : Doggox||
+|AnimalFeeder1|Animal feeder|Insert food to allow nearby animals to eat|
+|AnimalFood1|T1 Animal food|Animals fed with this have an augmented production.|
+|AnimalFood2|T2 Animal food|Animals fed with this have an augmented production.|
+|AnimalFood3|T3 Animal food|Animals fed with this have an augmented production.|
+|AnimalShelter1|Animal shelter|Insert creatures' DNA to spawn animals|
+|AntiToxinsExplosive1|T1 Toxic goo removal explosives|Use this to clean up large patch of goo at once|
+|AntiToxinsExplosive2|T2 Toxic goo removal explosives|Use this to clean up large patch of goo at once. Larger radius.|
+|Aquarium1|T1 Aquarium|Generates animals|
+|Aquarium2|T2 Aquarium|Generates animals|
+|AquariumTube1|Aquarium tube||
+|ArcadeMachine1|Arcade machine||
+|Arch1|Metal arch||
+|astrofood|Space Food|Restores health|
+|astrofood2|High quality food|Restores a lot of health|
+|AutoCrafter1|Auto-Crafter|Automatically crafts the chosen recipe if the ingredients are found within a certain range, either in a storage or directly in the world.|
+|Backpack1|T1 Backpack|Increases inventory size|
+|Backpack2|T2 Backpack|Increases inventory size|
+|Backpack3|T3 Backpack|Increases inventory size|
+|Backpack4|T4 Backpack|Increases inventory size|
+|Backpack5|T5 Backpack|Increases inventory size|
+|Backpack6|T6 Backpack|Increases inventory size|
+|Backpack7|T7 Backpack|Increases inventory size|
+|Bacteria1|Bacteria Sample||
+|BalzarQuartz|Blazar Quartz|Quartz containing tremendous amounts of energy|
+|Bauxite|Bauxite|Insert this in an ore breaker to extract rare ores|
+|Beacon|Beacon|Helps you find your way|
+|BedDouble|Double Bed||
+|BedDoubleColored|Customizable bed|Press it to change it's color|
+|BedSimple|Bed|A single bed. Allows you to sleep and save your progress.|
 |Bee1Hatched|Bee1Hatched||
-|Bee1Larvae|Méh lárva||
-|Beehive1|Méhkas|Növeli a növények és rovarok számát|
-|Beehive2|Méhkas T2|Mézet termel és méh lárvát nevel.|
-|biodome|Üvegház|Tökéletes hely növénytermesztésre és oxigén termelésre|
-|Biodome2|Üvegház T2|Fakérget termel|
-|Biolab|Biológiai laboratórium|Biológia és kémia labor. Lehetővé teszi biokémiai anyagok készítését receptek alapján|
-|Bioplastic1|Bioműanyag||
+|Bee1Larvae|Bee larva||
+|Beehive1|Beehive|Increases plants and insects|
+|Beehive2|T2 Beehive|Generates honey and bee larvae.|
+|biodome|Biodome|Perfect place to grow plants and generate 0²|
+|Biodome2|T2 Biodome|Generates tree bark|
+|Biolab|Biolab|Science lab. Allows you to craft bio recipes|
+|Bioplastic1|Bioplastic nugget||
 |BlueprintAutocrafter|BlueprintAutocrafter||
 |BlueprintBedDoubleColored|BlueprintBedDoubleColored||
 |BlueprintContainer3|BlueprintContainer3||
@@ -84,7 +85,7 @@
 |BlueprintSmartFabric|BlueprintSmartFabric||
 |BlueprintSofaColored|BlueprintSofaColored||
 |BlueprintSolarQuartz|BlueprintSolarQuartz||
-|BlueprintT1|Tervrajz mikrocsip|Az új tervrajzok feloldásához használd a "Tervrajzok" képernyőt|
+|BlueprintT1|Blueprint microchip|Use this in the blueprints screen to unlock a new blueprint|
 |BlueprintToxicityDiorama1|BlueprintToxicityDiorama1||
 |BlueprintToxicityDiorama2|BlueprintToxicityDiorama2||
 |BlueprintTradePlatform|BlueprintTradePlatform||
@@ -92,719 +93,719 @@
 |BlueprintVehicleJetpack1|BlueprintVehicleJetpack1||
 |BlueprintWallWaterLife|BlueprintWallWaterLife||
 |BlueprintWardensChip|BlueprintWardensChip||
-|BootsSpeed1|Sebességnövelő csizma T1|Növeli a mozgás sebességét|
-|BootsSpeed2|Sebességnövelő csizma T2|Növeli a mozgás sebességét|
-|BootsSpeed3|Sebességnövelő csizma T3|Növeli a mozgás sebességét|
+|BootsSpeed1|T1 Agility Boots|Increases movement speed|
+|BootsSpeed2|T2 Agility Boots|Increases movement speed|
+|BootsSpeed3|T3 Agility Boots|Increases movement speed|
 |Butterfly10Hatched|Butterfly10Hatched||
-|Butterfly10Larvae|Liux lepke lárva||
+|Butterfly10Larvae|Liux butterfly larva||
 |Butterfly11Hatched|Butterfly11Hatched||
-|Butterfly11Larvae|Nere lepke lárva||
+|Butterfly11Larvae|Nere butterfly larva||
 |Butterfly12Hatched|Butterfly12Hatched||
-|Butterfly12Larvae|Lorpen lepke lárva||
-|Butterfly13Hatched|Constela lepke lárva||
-|Butterfly13Larvae|Fiorente lepke lárva||
+|Butterfly12Larvae|Lorpen butterfly larva||
+|Butterfly13Hatched|Constela butterfly larva||
+|Butterfly13Larvae|Fiorente butterfly larva||
 |Butterfly14Hatched|Butterfly14Hatched||
-|Butterfly14Larvae|Alben lepke lárva||
+|Butterfly14Larvae|Alben butterfly larva||
 |Butterfly15Hatched|Butterfly15Hatched||
-|Butterfly15Larvae|Futura lepke lárva||
+|Butterfly15Larvae|Futura butterfly larva||
 |Butterfly16Hatched|Butterfly16Hatched||
-|Butterfly16Larvae|Imeo lepke lárva||
+|Butterfly16Larvae|Imeo butterfly larva||
 |Butterfly17Hatched|Butterfly17Hatched||
-|Butterfly17Larvae|Serena lepke lárva||
+|Butterfly17Larvae|Serena butterfly larva||
 |Butterfly18Hatched|Butterfly18Hatched||
-|Butterfly18Larvae|Arany lepke lárva||
+|Butterfly18Larvae|Golden butterfly larva||
 |Butterfly19Hatched|Butterfly19Hatched||
-|Butterfly19Larvae|Faleria lepke lárva||
+|Butterfly19Larvae|Faleria butterfly larva||
 |Butterfly1Hatched|Butterfly1Hatched||
-|Butterfly1Larvae|Azurae lepke lárva||
+|Butterfly1Larvae|Azurae butterfly larva||
 |Butterfly20Hatched|Butterfly20Hatched||
-|Butterfly20Larvae|Oesbe lepke lárva||
+|Butterfly20Larvae|Oesbe butterfly larva||
 |Butterfly21Hatched|Butterfly21Hatched||
-|Butterfly21Larvae|Lucia lepkelárva||
+|Butterfly21Larvae|Lucia butterfly larva||
 |Butterfly2Hatched|Butterfly2Hatched||
-|Butterfly2Larvae|Leani lepke lárva||
+|Butterfly2Larvae|Leani butterfly larva||
 |Butterfly3Hatched|Butterfly3Hatched||
-|Butterfly3Larvae|Fensea lepke lárva||
+|Butterfly3Larvae|Fensea butterfly larva||
 |Butterfly4Hatched|Butterfly4Hatched||
-|Butterfly4Larvae|Galaxe lepke lárva||
+|Butterfly4Larvae|Galaxe butterfly larva||
 |Butterfly5Hatched|Butterfly5Hatched||
-|Butterfly5Larvae|Abstreus lepke lárva||
+|Butterfly5Larvae|Abstreus butterfly larva||
 |Butterfly6Hatched|Butterfly6Hatched||
-|Butterfly6Larvae|Empalio lepke lárva||
+|Butterfly6Larvae|Empalio butterfly larva||
 |Butterfly7Hatched|Butterfly7Hatched||
-|Butterfly7Larvae|Penga lepke lárva||
+|Butterfly7Larvae|Penga butterfly larva||
 |Butterfly8Hatched|Butterfly8Hatched||
-|Butterfly8Larvae|Chevrone lepke lárva||
+|Butterfly8Larvae|Chevrone butterfly larva||
 |Butterfly9Hatched|Butterfly9Hatched||
-|Butterfly9Larvae|Aemel lepke lárva||
-|ButterflyDisplayer1|Lepke kirakatdoboz|Helyezz lepke lárvát bele, hogy láthasd a kifejlett lepkét|
-|ButterflyDome1|Lepke üvegház|Lepke lárva behelyezésével növeli a rovarok szintjét|
-|ButterflyFarm1|Lepke farm|Lepke lárva behelyezésével növeli a rovarok szintjét|
-|ButterflyFarm2|Lepke farm T2|Lepke lárva behelyezésével növeli a rovarok szintjét|
-|ButterflyFarm3|Lepke farm T3|Lepke lárva behelyezésével növeli a rovarok szintjét|
-|canister|Tartály||
-|Chair1|Szék||
-|Chair2|Kényelmes szék||
-|ChlorineCapsule1|Klór-dioxid||
-|CircuitBoard1|Áramköri lap|Fejlettebb gyártási receptekben használatos|
-|Cobalt|Kobalt||
-|ComAntenna|Kommunikációs antenna|A világűrből érkező adásokat fogadja, amiket az "Üzenetek" képernyőn elolvashatsz.|
-|Container1|Tároló láda|Közepes kapacitású tároló|
-|Container2|Tárolószekrény|Nagy kapacitású tároló|
-|Container3|Nagy kapacitású tároló T2|Sokkal nagyobb tároló|
-|ContainerAqualis|Kagyló||
-|ContainerGoldenAqualis|Arany kagyló||
-|ContainerMagnetism1|Mágneses anyagtároló|Egy nagy tároló a mi mágneses anyagokat tárol|
-|ContainerMagnetism2|Mágneses anyagtároló T2|Egy nagyon nagy tároló, ami mágneses anyagokat tárol|
-|ContainerToxic1|Toxikus ragacs tároló|Nagy toxikus ragacs tároló a toxikus területek megtisztításának elősegítésére|
-|CookCake1|Szülinapi torta|Egy éves szülinapi torta|
-|CookChocolate|Csokoládé||
-|CookCocoaGrowable|Kakaó||
-|CookCocoaSeed|Kakaóbab||
-|CookCookie1|Süti|Csokoládés süti|
-|CookCroissant|Croissant|Egy tökéletes francia croissant|
-|CookFlour|Liszt||
-|CookingStation1|Tűzhely|Ételt főzhetsz rajta|
-|CookStew1|Mézes bab||
-|CookStewFish1|Halleves||
-|CookWheatGrowable|Búza||
-|CookWheatSeed|Búzacsíra||
-|CosmicQuartz|Kozmikus Kvarc|Óriási energiát tartalmazó kvarc. Helyezd be egy érczúzóba más ritka kvarc kinyeréséhez|
-|Counter1|Munkalap||
-|Counter2|Munkalap||
-|CraftStation1|Gyártó állomás T2|Fejlettebb gyártó állomás jobb tárgyak és felszerelések készítéséhez|
-|CraftStation2|Továbbfejlesztett gyártóállomás|Fejlett tárgyak és felszerelések készítéséhez használható|
-|DebrisContainer1|Tároló az űrből|Űrtörmelék|
-|DeparturePlatform|Kivonási platform|Csatlakozás egy pályán keringő űrhajóhoz|
-|Desktop1|Asztal|Asztal, amire képernyőket helyezhetsz|
-|Desktop2|Munkaasztal||
-|Destructor1|Aprítógép|Gombnyomásra megsemmisíti a behelyezett tárgyakat|
-|DetoxificationMachine1|Detoxifikáló gép T1|Helyezz bele toxikus tárgyakat a megtisztításukhoz és a toxinok kinyeréséhez.|
-|DetoxificationMachine2|Detoxifikáló gép T2|Helyezz bele toxikus tárgyakat a megtisztításukhoz és a toxinok kinyeréséhez.|
-|DetoxificationMachine3|Detoxifikáló gép T3|Helyezz bele toxikus tárgyakat a megtisztításukhoz és a toxinok kinyeréséhez.|
-|DisplayCase|Kirakat állvány||
-|DNASequence|Állati DNS|Helyezd be egy állatmenedékbe az állatok ívásához|
-|Dolomite|Dolomit|Helyezd bele egy Érczúzóba a ritka ércek kinyeréséhez|
-|door|Lakótér ajtó|Hozzáférést biztosít a lakótérhez|
-|Drill0|Fúró T1|Növeli a légkör nyomását a talajban rekedt gázok kinyerésével|
-|Drill1|Fúró T2|Növeli a légkör nyomását a talajban rekedt gázok kinyerésével|
-|Drill2|Fúró T3|Növeli a légkör nyomását a talajban rekedt gázok kinyerésével|
-|Drill3|Fúró T4|Növeli a légkör nyomását a talajban rekedt gázok kinyerésével|
-|Drill4|Fúró T5|Növeli a légkör nyomását a talajban rekedt gázok kinyerésével|
-|Drone1|Drón T1|Anyagokat szállít a kínálati készletből a hozzá tartozó igénylő készletbe|
-|Drone2|Drón T2|Gyorsabb drón|
-|Drone3|Drón T3|Sokkal gyorsabb drón|
+|Butterfly9Larvae|Aemel butterfly larva||
+|ButterflyDisplayer1|Butterfly display box|Place a butterfly larva inside to see the butterfly|
+|ButterflyDome1|Butterfly dome|Insert butterfly larvae to increase insects levels|
+|ButterflyFarm1|Butterfly farm|Insert butterfly larvae to increase insects levels|
+|ButterflyFarm2|T2 Butterfly Farm|Insert butterfly larvae to increase insects levels|
+|ButterflyFarm3|T3 Butterfly Farm|Insert butterfly larvae to increase insects levels|
+|canister|Canister||
+|Chair1|Chair||
+|Chair2|Cozy chair||
+|ChlorineCapsule1|Chlorine dioxide||
+|CircuitBoard1|Circuit board|Used in advanced crafting recipes|
+|Cobalt|Cobalt||
+|ComAntenna|Communication Antenna|Receives transmissions from outer space. Use in combination with transmissions screen.|
+|Container1|Storage crate|Medium storage container|
+|Container2|Locker Storage|Large storage container|
+|Container3|T2 Locker Storage|A much bigger storage|
+|ContainerAqualis|Clam||
+|ContainerGoldenAqualis|Golden clam||
+|ContainerMagnetism1|Magnetic material storage|A large storage container that can contain magnetic materials|
+|ContainerMagnetism2|T2 Magnetic material storage|A very large storage container that can contain magnetic materials|
+|ContainerToxic1|Toxic goo storage|A large toxic goo container to help cleaning the toxic areas|
+|CookCake1|Birthday cake|First birthday cake|
+|CookChocolate|Chocolate||
+|CookCocoaGrowable|Cocoa||
+|CookCocoaSeed|Cocoa seed||
+|CookCookie1|Cookie|Chocolate cookie|
+|CookCroissant|Croissant|A perfect French croissant|
+|CookFlour|Flour||
+|CookingStation1|Cooking station|Allows you to cook food|
+|CookStew1|Honey cooked beans||
+|CookStewFish1|Fish soup||
+|CookWheatGrowable|Wheat||
+|CookWheatSeed|Wheat seeds||
+|CosmicQuartz|Cosmic Quartz|Quartz containing tremendous amounts of energy.|
+|Counter1|Countertop||
+|Counter2|Countertop||
+|CraftStation1|T2 Craft Station|Improved crafting station to craft better tools|
+|CraftStation2|Advanced Craft Station|Craft new advanced tools and blueprints|
+|DebrisContainer1|Container from space|Debris from space|
+|DeparturePlatform|Extraction platform|Used to rejoin a ship in orbit|
+|Desktop1|Desktop|A desk to place your screens|
+|Desktop2|Desktop||
+|Destructor1|Shredder machine|Destroys items placed inside|
+|DetoxificationMachine1|T1 Detoxification machine|Insert toxic elements in this machine to purify them and extract toxins.|
+|DetoxificationMachine2|T2 Detoxification machine|Insert toxic elements in this machine to purify them and extract toxins.|
+|DetoxificationMachine3|T3 Detoxification machine|Insert toxic elements in this machine to purify them and extract toxins.|
+|DisplayCase|Display case||
+|DNASequence|Creature DNA|Insert it into an animal shelter to spawn an animal|
+|Dolomite|Dolomite|Insert this in an ore breaker to extract rare ores|
+|door|Living compartment door|Provides access to a living compartment|
+|Drill0|T1 Drill|Generates pressure by releasing gases trapped in the ground|
+|Drill1|T2 Drill|Generates pressure by releasing gases trapped in the ground|
+|Drill2|T3 Drill|Generates pressure by releasing gases trapped in the ground|
+|Drill3|T4 Drill|Generates pressure by releasing gases trapped in the ground|
+|Drill4|T5 Drill|Generates pressure by releasing gases trapped in the ground|
+|Drone1|T1 Drone|Transports materials from supply inventories to corresponding demand inventories|
+|Drone2|T2 Drone|Faster Drone|
+|Drone3|T3 Drone|Way faster drone|
 |DroneExplodable|DroneExplodable||
-|DroneLog|Drón Napló|A drón utolsó naplója. Később még hasznos lehet.|
-|DroneStation1|Drón állomás|Bekapcsolja a logisztikai hálózatot és drónok készítését teszi lehetővé|
-|Ecosystem1|Ökoszisztéma|Lárvákat nevel és növeli a növényzet szintjét|
+|DroneLog|Drone's Log|The drone’s last log. This could prove useful later.|
+|DroneStation1|Drone station|Activates the logistics system and enables drone creation|
+|Ecosystem1|Ecosystem|Produces larvaes and increase plants level|
 |Elevator|Elevator||
-|EndingExplosives|Nagy robbanóeszköz|Helyezd ezt az anomália alá, majd aktiváld, hogy elhagyhasd a bolygót.|
-|EnergyGenerator1|Szélturbina|Energiát termel a bolygó összes gépének működtetéséhez|
-|EnergyGenerator2|Napelem T1|Energiát termel a bolygó összes gépének működtetéséhez|
-|EnergyGenerator3|Napelem T2|Energiát termel a bolygó összes gépének működtetéséhez|
-|EnergyGenerator4|Atomreaktor T1|Energiát termel a bolygó összes gépének működtetéséhez|
-|EnergyGenerator5|Atomreaktor T2|Energiát termel a bolygó összes gépének működtetéséhez|
-|EnergyGenerator6|Fúziós reaktor|Energiát termel a bolygó összes gépének működtetéséhez|
-|EquipmentIncrease1|Külső tartóváz T1|Felszerelés-tárhely méretének növelése|
-|EquipmentIncrease2|Külső tartóváz T2|Felszerelés-tárhely méretének növelése|
-|EquipmentIncrease3|Külső tartóváz T3|Felszerelés-tárhely méretének növelése|
-|EquipmentIncrease4|Külső tartóváz T4|Felszerelés-tárhely méretének növelése|
-|EquipmentIncrease5|Külső tartóváz T5|Felszerelés-tárhely méretének növelése|
-|EscapePod|Mentőkapszula||
+|EndingExplosives|Large explosive device|Place this under the Wardens’ anomaly and trigger it to be able to leave the planet|
+|EnergyGenerator1|Wind turbine|Generates energy that powers all machines on the planet|
+|EnergyGenerator2|T1 Solar Panel|Generates energy that powers all machines on the planet|
+|EnergyGenerator3|T2 Solar Panel|Generates energy that powers all machines on the planet|
+|EnergyGenerator4|T1 Nuclear Reactor|Generates energy that powers all machines on the planet|
+|EnergyGenerator5|T2 Nuclear Reactor|Generates energy that powers all machines on the planet|
+|EnergyGenerator6|Nuclear Fusion generator|Generates energy that powers all machines on the planet|
+|EquipmentIncrease1|T1 Exoskeleton|Increases equipment capacity|
+|EquipmentIncrease2|T2 Exoskeleton|Increases equipment capacity|
+|EquipmentIncrease3|T3 Exoskeleton|Increases equipment capacity|
+|EquipmentIncrease4|T4 Exoskeleton|Increases equipment capacity|
+|EquipmentIncrease5|T5 Exoskeleton|Increases equipment capacity|
+|EscapePod|Escape pod||
 |EscapePodHumble|EscapePodHumble||
 |EscapePodInterplanetary|EscapePodInterplanetary||
 |EscapePodMagnetaris|EscapePodMagnetaris||
 |EscapePodToxicity|EscapePodToxicity||
-|ExerciseBike1|Szobakerékpár||
-|Explosive|Robbanószer|Használd tárgyak felrobbantásához|
-|FabricBlue|Szövet||
-|Farm1|Kinti farm|Helyezz bele növénymagot, hogy egyszerre több növényt termessz|
-|Farm2|Kinti farm T2|Helyezz bele növénymagot, hogy egyszerre több növényt termessz|
-|Faucet1|Csap||
-|Fence|Korlát||
-|FenceRounded|Görbülő kerítés||
-|Fertilizer1|Műtrágya||
-|Fertilizer2|Műtrágya T2||
-|Fertilizer3|Műtrágya T3||
-|Fireplace|Tábortűz|Egy kis meleget ad|
-|Fish10Eggs|Tiloo halikra||
+|ExerciseBike1|Indoor bike||
+|Explosive|Explosive|Use it to blow up objects.|
+|FabricBlue|Fabric||
+|Farm1|Outdoor farm|Insert a vegetable seed in it to grow multiple vegetables|
+|Farm2|T2 Outdoor farm|Insert a vegetable seed in it to grow multiple vegetables|
+|Faucet1|Faucet||
+|Fence|Fence||
+|FenceRounded|Rounded fence||
+|Fertilizer1|Fertilizer||
+|Fertilizer2|T2 Fertilizer||
+|Fertilizer3|T3 Fertilizer||
+|Fireplace|Fireplace|For a bit of warmth|
+|Fish10Eggs|Tiloo fish eggs||
 |Fish10Hatched|Fish10Hatched||
-|Fish11Eggs|Arany halikra||
+|Fish11Eggs|Golden fish eggs||
 |Fish11Hatched|Fish11Hatched||
-|Fish12Eggs|Velkia halikra||
+|Fish12Eggs|Velkia fish eggs||
 |Fish12Hatched|Fish12Hatched||
-|Fish13Eggs|Galbea halikra||
+|Fish13Eggs|Galbea fish eggs||
 |Fish13Hatched|Fish13Hatched||
-|Fish14Eggs|Stabu halikra||
+|Fish14Eggs|Stabu fish eggs||
 |Fish14Hatched|Fish14Hatched||
-|Fish15Eggs|Atabu halikra||
+|Fish15Eggs|Atabu fish eggs||
 |Fish15Hatched|Fish15Hatched||
-|Fish1Eggs|Provios halikra||
+|Fish1Eggs|Provios fish eggs||
 |Fish1Hatched|Fish1Hatched||
-|Fish2Eggs|Vilnus halikra||
+|Fish2Eggs|Vilnus fish eggs||
 |Fish2Hatched|Fish2Hatched||
-|Fish3Eggs|Gerrero halikra||
+|Fish3Eggs|Gerrero fish eggs||
 |Fish3Hatched|Fish3Hatched||
-|Fish4Eggs|Khrom halikra||
+|Fish4Eggs|Khrom fish eggs||
 |Fish4Hatched|Fish4Hatched||
-|Fish5Eggs|Ulani halikra||
+|Fish5Eggs|Ulani fish eggs||
 |Fish5Hatched|Fish5Hatched||
-|Fish6Eggs|Aelera halikra||
+|Fish6Eggs|Aelera fish eggs||
 |Fish6Hatched|Fish6Hatched||
-|Fish7Eggs|Tegede halikra||
+|Fish7Eggs|Tegede fish eggs||
 |Fish7Hatched|Fish7Hatched||
-|Fish8Eggs|Ecaru halikra||
+|Fish8Eggs|Ecaru fish eggs||
 |Fish8Hatched|Fish8Hatched||
-|Fish9Eggs|Buyu halikra||
+|Fish9Eggs|Buyu fish eggs||
 |Fish9Hatched|Fish9Hatched||
-|FishDisplayer1|Akvárium|Helyezz bele halikrát, hogy halakat láss|
-|FishFarm1|Hal farm|Halakat tenyészt|
-|FishFarm2|Hal farm T2|Halakat tenyészt|
-|Flare|Fáklya|Különféle helyszínek más-más színnel történő megvilágításához. Lebontással eltávolítható.|
-|FloatingWater|Lebegő vízcsepp|Oltja a szomjadat egy kicsit|
-|FloorAngleGlass|Lekerekített üvegpadló|Üvegezett padló vagy menyezet lekerekített lakóterekhez|
-|FloorGlass|Lakótér üveg|Üvegtető vagy üvegpadló a lakóterekhez|
-|FlowerPot1|Virágcserép|Helyezz be egy virágmagot, hogy virág nőjön belőle|
-|FlowerPot2|Függő virágcserép||
-|FlowerPot3|Nagy virágcserép||
-|Foundation|Állványzat|Felhasználható kültéri állványzatként, képcsőként, magaslatok eléréséhez vagy bármire, amire csak gondolsz|
-|FoundationAngle|Alapozás – Szögben||
-|FoundationSlope|Alapozás : lejtő||
-|FountainBig|Szökőkút|Egy dekoratív szökőkút|
-|Fridge1|Hűtő||
-|Frog10Eggs|Kenjoss békapete||
+|FishDisplayer1|Fish display|Insert a fish egg to see the fish|
+|FishFarm1|Fish farm|Generates animals|
+|FishFarm2|T2 Fish farm|Generates animals|
+|Flare|Flare|Use it to light places up in different colors. Deconstruct it to get rid of it.|
+|FloatingWater|Suspended water droplet|Quenches some of your thirst|
+|FloorAngleGlass|Rounded glass floor|Glass floor or ceiling for rounded living compartments|
+|FloorGlass|Living compartment glass|Glass floor or ceiling for living compartments|
+|FlowerPot1|Flower Pot|Insert a seed in this to grow a flower|
+|FlowerPot2|Hanging flower Pot||
+|FlowerPot3|Big flower pot||
+|Foundation|Foundation grid|Structures can be used to create outdoor floors and stairs, to reach new spaces or for anything you can imagine|
+|FoundationAngle|Foundation – Angle||
+|FoundationSlope|Foundation – Slope||
+|FountainBig|Fountain|A decorative fountain|
+|Fridge1|Fridge||
+|Frog10Eggs|Kenjoss frog eggs||
 |Frog10Hatched|Frog10Hatched||
-|Frog11Eggs|Lavaum békapete||
+|Frog11Eggs|Lavaum frog eggs||
 |Frog11Hatched|Frog11Hatched||
-|Frog12Eggs|Leglus békapete||
+|Frog12Eggs|Leglus frog eggs||
 |Frog12Hatched|Frog12Hatched||
-|Frog13Eggs|Jumi békapete||
+|Frog13Eggs|Jumi frog eggs||
 |Frog13Hatched|Frog13Hatched||
-|Frog14Eggs|Seren békapete||
+|Frog14Eggs|Seren frog eggs||
 |Frog14Hatched|Frog14Hatched||
-|Frog15Eggs|Acuzzi békapete||
+|Frog15Eggs|Acuzzi frog eggs||
 |Frog15Hatched|Frog15Hatched||
-|Frog16Eggs|Toxifia békapete||
+|Frog16Eggs|Toxifia frog eggs||
 |Frog16Hatched|Frog16Hatched||
-|Frog17Eggs|Magnex békapete||
+|Frog17Eggs|Magnex frog eggs||
 |Frog17Hatched|Frog17Hatched||
-|Frog1Eggs|Általános békapete|A szabadban, természetes tócsákban találhatóak|
+|Frog1Eggs|Generic frog eggs|Find these in the wild, near natural ponds|
 |Frog1Hatched|Frog1Hatched||
-|Frog2Eggs|Huli békapete||
+|Frog2Eggs|Huli frog eggs||
 |Frog2Hatched|Frog2Hatched||
-|Frog3Eggs|Felicianna békapete||
+|Frog3Eggs|Felicianna frog eggs||
 |Frog3Hatched|Frog3Hatched||
-|Frog4Eggs|Strabo békapete||
+|Frog4Eggs|Strabo frog eggs||
 |Frog4Hatched|Frog4Hatched||
-|Frog5Eggs|Trajuu békapete||
+|Frog5Eggs|Trajuu frog eggs||
 |Frog5Hatched|Frog5Hatched||
-|Frog6Eggs|Aiolus békapete||
+|Frog6Eggs|Aiolus frog eggs||
 |Frog6Hatched|Frog6Hatched||
-|Frog7Eggs|Afae békapete||
+|Frog7Eggs|Afae frog eggs||
 |Frog7Hatched|Frog7Hatched||
-|Frog8Eggs|Cillus békapete||
+|Frog8Eggs|Cillus frog eggs||
 |Frog8Hatched|Frog8Hatched||
-|Frog9Eggs|Amedo békapete||
+|Frog9Eggs|Amedo frog eggs||
 |Frog9Hatched|Frog9Hatched||
-|FrogDisplayer1|Béka kirakatdoboz|Helyezz bele békapetét a kifejlett béka megjelenítéséhez|
-|FrogGoldEggs|Arany békapete||
+|FrogDisplayer1|Frog displayer|Insert a frog egg to display a frog|
+|FrogGoldEggs|Golden frog eggs||
 |FrogGoldHatched|FrogGoldHatched||
-|FuseAnimals1|Állat-szorzó biztosíték|Helyezd be ezt a biztosítékot egy Optimalizálóba a közeli gépek teljesítményének növeléséhez|
-|FuseCartridge|Biztosíték henger|Biztosítékok gyártásához használható|
-|FuseEnergy1|Energia-szorzó biztosíték|Helyezd be ezt a biztosítékot egy Optimalizálóba a közeli gépek teljesítményének növeléséhez|
-|FuseGrowth1|Növekedés-szorzó biztosíték|Helyezd be ezt a biztosítékot egy Optimalizálóba a közeli növény- és zöldségtermesztő gépek teljesítményének növeléséhez|
-|FuseHeat1|Hő-szorzó biztosíték|Helyezd be ezt a biztosítékot egy Optimalizálóba a közeli gépek teljesítményének növeléséhez|
-|FuseInsects1|Rovar-szorzó biztosíték|Helyezd be ezt a biztosítékot egy Optimalizálóba a közeli gépek teljesítményének növeléséhez|
-|FuseOxygen1|Oxigén-szorzó biztosíték|Helyezd be ezt a biztosítékot egy Optimalizálóba a közeli gépek teljesítményének növeléséhez|
-|FusePlants1|Növény-szorzó biztosíték|Helyezd be ezt a biztosítékot egy Optimalizálóba a közeli gépek teljesítményének növeléséhez|
-|FusePressure1|Nyomás-szorzó biztosíték|Helyezd be ezt a biztosítékot egy Optimalizálóba a közeli gépek teljesítményének növeléséhez|
-|FuseProduction1|Termelési-szorzó biztosíték|Helyezd be ezt a biztosítékot egy Optimalizálóba, hogy a közeli, generáló-jellegű gépek generálási idejét csökkentse|
-|FusePurification1|Tisztasági szorzó biztosíték|Helyezd be ezt a biztosítékot egy Optimalizálóba a közeli gépek teljesítményének növeléséhez|
-|FuseTradeRocketsSpeed1|Kereskedelmi rakéta szorzó biztosíték|Helyezd be ezt a biztosítékot egy optimalizálóba a közeli Kereskedelmi rakéták sebességének növeléséhez.|
-|FusionEnergyCell|Fúziós energiacella|Energiacella fúziós reaktorhoz|
-|FusionGenerator1|Fúziós reaktor|Energiát termel fúziós energiacellák segítségével|
-|GasExtractor1|Gázkinyerő|Gázokat nyer ki automatikusan a talajból|
-|GasExtractor2|Gázkinyerő T2|Gázokat nyer ki automatikusan a talajból|
+|FuseAnimals1|Animals multiplier fuse|Insert this fuse in an optimizer to boost the performance of nearby machines|
+|FuseCartridge|Fuse cartridge|Required to craft fuses|
+|FuseEnergy1|Energy multiplier fuse|Insert this fuse in an optimizer to boost performance of nearby energy generators|
+|FuseGrowth1|Growth multiplier fuse|Insert this fuse in an optimizer to increase growth speed of nearby machines that grow plants or vegetables|
+|FuseHeat1|Heat multiplier fuse|Insert this fuse in an optimizer to boost the performance of nearby machines|
+|FuseInsects1|Insects multiplier fuse|Insert this fuse in an optimizer to boost the performance of nearby machines|
+|FuseOxygen1|Oxygen multiplier fuse|Insert this fuse in an optimizer to boost the performance of nearby machines|
+|FusePlants1|Plant multiplier fuse|Insert this fuse in an optimizer to boost the performance of nearby machines|
+|FusePressure1|Pressure multiplier fuse|Insert this fuse in an optimizer to boost the performance of nearby machines|
+|FuseProduction1|Production multiplier fuse|Insert this fuse in an optimizer to speed up generation time for machines that generate items|
+|FusePurification1|Purification multiplier fuse|Insert this fuse in an optimizer to boost the performance of nearby machines|
+|FuseTradeRocketsSpeed1|Trade rocket multiplier fuse|Insert this fuse into an optimizer to increase the speed of nearby trade space rockets|
+|FusionEnergyCell|Fusion Energy Cell|Nuclear fusion cell|
+|FusionGenerator1|Fusion reactor|Provides energy using nuclear fusion cells|
+|GasExtractor1|Gas Extractor|Automatically extracts gas from the ground|
+|GasExtractor2|T2 Gas Extractor|Automatically extracts gas from the ground|
 |GenerationGroupVein|GenerationGroupVein||
-|GeneticExtractor1|Genetikai kinyerő|Genetikai tényezőket nyer ki a különféle élőlényekből|
-|GeneticManipulator1|DNS-manipulátor|Manipulálja a DNS-t új gének létrehozásához|
-|GeneticSynthetizer1|Genetikai szintetizáló|Állati DNS-t készít a különféle behelyezett genetikai jellemvonások felhasználásával|
-|GeneticTrait|Genetikai jellemvonás|Helyezd be egy genetikai szintetizálóba egy új állat létrehozásához|
-|GoldenContainer|Aranyláda||
-|GoldenEffigie1|Aranyfigura||
-|GoldenEffigie2|Aranyfigura|Golden effigy|
-|GoldenEffigie3|Aranyfigura||
-|GoldenEffigie4|Arany figura||
-|GoldenEffigie5|Aranyfigura||
-|GoldenEffigie6|Aranyfigura||
-|GoldenEffigie7|Aranyfigura||
-|GoldenEffigie8|Aranyfigura||
-|GoldenEffigie9|Aranyfigura||
-|GoldenMagnetarisEffigie1|Aranyfigura||
-|GoldenMagnetarisEffigie2|Aranyfigura||
-|GoldenMagnetarisEffigie3|Aranyfigura||
-|GoldenMagnetarisEffigie4|Aranyfigura||
-|GoldenMagnetarisEffigie5|Aranyfigura||
-|GoldenMagnetarisEffigie6|Aranyfigura||
-|GoldenToxicityEffigie1|Aranyfigura||
-|GoldenToxicityEffigie2|Aranyfigura||
-|GoldenToxicityEffigie3|Aranyfigura||
-|GoldenToxicityEffigie4|Aranyfigura||
-|GoldenToxicityEffigie5|Aranyfigura||
-|GoldenToxicityEffigie6|Aranyfigura||
-|GrassSpreader1|Füvesítő|Füvet növeszt, biomasszát termel|
-|HarvestingRobot1|Begyűjtő robot|Automatikusan begyűjti a közelében lévő organikus anyagokat. Használj Térképinformációs Rakéta T2-t, hogy lásd, hova telepítsd.|
-|Heater1|Fűtőtest T1|Hőt termel|
-|Heater2|Fűtőtest T2|Hőt termel|
-|Heater3|Fűtőtest T3|Hőt termel|
-|Heater4|Fűtőtest T4|Hőt termel|
-|Heater5|Fűtőtest T5|Hőt termel|
-|HologramGenerator|Hologram kivetítő|Helyezz bele egy tárgyat a hologramjának kivetítéséhez|
-|honey|Méz||
-|HudChipCleanConstruction|Mikrocsip – Építés képernyő szűrő|Elrejti az alacsonyabb szintű szerkezeteket és gépeket az építés menüben.|
-|HudCompass|Mikrocsip - Iránytű|Iránytűt ad a sisak kijelzőjéhez|
-|ice|Jég||
-|Incubator1|Inkubátor|Rovarok létrehozása lárva és mutagén felhasználásával. A mutációval ugyanazon recept más és más lárvát hoz létre. Bizonyos mutációkat fel kell fedezni.|
-|Incubator2|Inkubátor T2|Automatikusan új életet nevel. Mutációk ugyanabból a receptből különféle fajokat hozhatnak létre. Néhány mutációt fel kell először fedezned.|
-|InsideLamp1|Benti lámpa|Bárhol elhelyezhető lámpa|
-|InsideLamp2|Intenzív területi lámpa|Egy nagyintenzitású lámpa, amit bárhová építhetsz|
-|InteriorStairs1|Belső lépcső||
-|InterplanetaryExchangePlatform1|Bolygóközi szállító űrsikló|Elhozza a más bolygókon lévő bármilyen nyersanyagot vagy tárgyat|
-|Iridium|Irídium||
-|Iron|Vas||
-|Ivy1|Borostyán||
-|Jetpack1|Hátirakéta T1|Lehetővé teszi a repülést és növeli a mozgás sebességét|
-|Jetpack2|Hátirakéta T2|Lehetővé teszi a repülést és növeli a mozgás sebességét|
-|Jetpack3|Hátirakéta T3|Lehetővé teszi a repülést és növeli a mozgás sebességét|
-|Jetpack4|Hátirakéta T4|Lehetővé teszi a repülést és növeli a mozgás sebességét|
-|Jetpack5|Hátirakéta T5|Lehetővé teszi a repülést és növeli a mozgás sebességét|
-|Keycard1|Belépőkártya|Zárt ajtókat nyit meg|
-|KeyCard2|Kulcskártya||
-|Ladder|Beltéri létra|Létra a lakótér szintjei közötti közlekedéshez|
-|LarvaeBase1|Gyakori lárva|Új fajok létrehozására használható az inkubátorban. Megtalálható odakint, amint a terraformálás eléri a rovar szakaszt.|
-|LarvaeBase2|Nem gyakori lárva|Új fajok létrehozására használható az inkubátorban. Megtalálható odakint, amint a terraformálás eléri a rovar szakaszt.|
-|LarvaeBase3|Ritka lárva|Új fajok létrehozására használható az inkubátorban. Megtalálható odakint, amint a terraformálás eléri a rovar szakaszt.|
-|LaunchPlatform|Kilövőállás|Rakéták kilövése jelentősen gyorsítja a terraformálási folyamatot|
-|LaunchPlatform2|Kilövőállás T2|Lehetővé teszi a rakéták automatikus építését és indítását. Helyezz tárolókat a platform tetejére és lásd el azokat a szükséges nyersanyagokkal.|
-|LavaLamp1|Láva Lámpa||
-|Library1|Könyvtár||
-|LightBoxMedium|Fénydoboz|Fényt kibocsátó doboz|
-|LightingCollector1|Villámhárító T1|Véd és felfogja a villámokat|
-|LightingCollector2|Villámhárító T2|Véd és felfogja a villámokat. Nagyobb területet véd.|
-|LightingCollector3|Villámhárító T3|Véd és felfogja a villámokat. Nagyobb területet véd.|
-|LightningProtection1|Villámvédelem T1|Tovább bírod sérülés nélkül a villámlások közben|
-|LightningProtection2|Villámvédelem T2|Tovább bírod sérülés nélkül a villámlások közben|
-|LightningProtection3|Villámvédelem T3|Tovább bírod sérülés nélkül a villámlások közben|
-|Locker1|Tároló||
-|Magnesium|Magnézium||
-|MagnetarEnergyCell|Magnetár energiacella||
-|MagnetarEnergyCell2|Magnetar energiacella T2||
-|MagnetarLightning|Magnetár villám||
-|MagnetarOrganic|Magnetar gyümölcs||
-|MagnetarPlasma|Magnetár plazma||
-|MagnetarQuantic|Kvantum Magnetár||
-|MagnetarQuartz|Magnetár Kvarc|Tetemes mennyiségű energiát tároló kvarc|
+|GeneticExtractor1|Genetic extractor|Allows the extraction of genetic traits from a multitude of living beings|
+|GeneticManipulator1|Tree seed sequencer|Creates tree seeds|
+|GeneticSynthetizer1|Genetic synthesizer|Creates a creature's DNA by combining genetic traits|
+|GeneticTrait|Genetic trait|Insert it in a genetic synthesizer to create a new creature|
+|GoldenContainer|Golden Crate||
+|GoldenEffigie1|Golden effigy||
+|GoldenEffigie2|Golden effigy|Golden effigy|
+|GoldenEffigie3|Golden effigy||
+|GoldenEffigie4|Golden effigy||
+|GoldenEffigie5|Golden effigy||
+|GoldenEffigie6|Golden effigy||
+|GoldenEffigie7|Golden effigy||
+|GoldenEffigie8|Golden effigy||
+|GoldenEffigie9|Golden effigy||
+|GoldenMagnetarisEffigie1|Golden effigy||
+|GoldenMagnetarisEffigie2|Golden effigy||
+|GoldenMagnetarisEffigie3|Golden effigy||
+|GoldenMagnetarisEffigie4|Golden effigy||
+|GoldenMagnetarisEffigie5|Golden effigy||
+|GoldenMagnetarisEffigie6|Golden effigy||
+|GoldenToxicityEffigie1|Golden effigy||
+|GoldenToxicityEffigie2|Golden effigy||
+|GoldenToxicityEffigie3|Golden effigy||
+|GoldenToxicityEffigie4|Golden effigy||
+|GoldenToxicityEffigie5|Golden effigy||
+|GoldenToxicityEffigie6|Golden effigy||
+|GrassSpreader1|Grass Spreader|Grows grass outside, generates Biomass|
+|HarvestingRobot1|Harvesting robot|Automatically harvests organic items around it based on its location. Use the map with the T2 Map information rocket to see where to place it.|
+|Heater1|T1 Heater|Generates heat|
+|Heater2|T2 Heater|Generates heat|
+|Heater3|T3 Heater|Generates heat|
+|Heater4|t4 Heater|Generates heat|
+|Heater5|T5 Heater|Generates heat|
+|HologramGenerator|Hologram projector|Insert an item into it to generate a hologram|
+|honey|Honey||
+|HudChipCleanConstruction|Microchip - Construction menu filter|Hides lower tiers of items from the construction menu|
+|HudCompass|Microchip - Compass|Adds a compass to your screen|
+|ice|Ice||
+|Incubator1|Incubator|Use this to create new insects with larvae and mutagen. Mutations can create different larvae with the same recipe. Some mutations have to be discovered.|
+|Incubator2|T2 Incubator|Automatically creates new living species. Mutations can create different living species with the same recipe. Some mutations have to be discovered.|
+|InsideLamp1|Area Lamp|A lamp that can be placed anywhere|
+|InsideLamp2|Intense area lamp|A high intensity lamp that can be placed anywhere|
+|InteriorStairs1|Interior stairs||
+|InterplanetaryExchangePlatform1|Interplanetary exchange shuttle|Allows you to retrieve any resources you have on other planets|
+|Iridium|Iridium||
+|Iron|Iron||
+|Ivy1|Ivy||
+|Jetpack1|T1 Jetpack|Allows you to fly in the air and increases displacement speed|
+|Jetpack2|T2 Jetpack|Allows you to fly in the air and increases displacement speed|
+|Jetpack3|T3 Jetpack|Allows you to fly in the air and increases displacement speed|
+|Jetpack4|T4 Jetpack|Allows you to fly in the air and increases displacement speed|
+|Jetpack5|T5 Jetpack|Allows you to fly in the air and increases displacement speed|
+|Keycard1|Access card|Used to open closed doors|
+|KeyCard2|Access card||
+|Ladder|Indoor ladder|Indoor ladder to climb between living compartments|
+|LarvaeBase1|Common larva|Use it in the incubator to create new species. Found outside when insect stage is reached.|
+|LarvaeBase2|Uncommon larva|Use it in the incubator to create new species. Found outside when insect stage is reached.|
+|LarvaeBase3|Rare larva|Use it in the incubator to create new species. Found outside when insect stage is reached.|
+|LaunchPlatform|Launch Platform|Greatly speeds up the terraformation process by sending rockets into space|
+|LaunchPlatform2|T2 Launch Platform|Enables the automatic crafting and launching of rockets. Place containers on top of the platform and supply them with the necessary materials to automatically craft and launch rockets.|
+|LavaLamp1|Lava lamp||
+|Library1|Library||
+|LightBoxMedium|Light Box|A box emitting light|
+|LightingCollector1|T1 Lightning rod|Protects against lightning and captures it|
+|LightingCollector2|T2 Lightning rod|Protects against lightning and captures it. Bigger protection zone.|
+|LightingCollector3|T3 Lightning rod|Protects against lightning and captures it. Bigger protection zone.|
+|LightningProtection1|T1 lightning protection|Allows to stay under lightning longer before getting hurt|
+|LightningProtection2|T2 lightning protection|Allows to stay under lightning even longer before getting hurt|
+|LightningProtection3|T3 lightning protection|Allows to stay under lightning even longer before getting hurt|
+|Locker1|Locker||
+|Magnesium|Magnesium||
+|MagnetarEnergyCell|Magnetar energy cell||
+|MagnetarEnergyCell2|T2 Magnetar energy cell||
+|MagnetarLightning|Magnetar lightning||
+|MagnetarOrganic|Magnetar fruit||
+|MagnetarPlasma|Magnetar plasma||
+|MagnetarQuantic|Quantum Magnetar||
+|MagnetarQuartz|Magnetar Quartz|Quartz containing tremendous amounts of energy|
 |MagnetarWater|MagnetarWater||
-|MagnetarWaterCollector1|Folyékony magnetár gyűjtő|Folyékony magnetárt gyűjt, ha folyékony magnetárra helyezed.|
-|MagnetismCraftStation1|Gyártó állomás – Mágnesessék|Mágnesességgel kapcsolatos gyártó állomás|
+|MagnetarWaterCollector1|Liquid magnetar collector|Allows collection of liquid magnetar when placed on liquid magnetar surfaces.|
+|MagnetismCraftStation1|Craft Station – Magnetism|Magnetism related crafting station|
 |MagnetismStabilizer1|MagnetismStabilizer1||
-|Magnets1|Neodímium mágnes|Mágneses tárgyak gyártására szolgáló mágnes|
-|Magnets2|Neodímium szupermágnes|Ritka mágneses tárgyak gyártására szolgáló mágnes|
-|MapChip|Mikrocsip – Térkép|A térkép megjelenítése gombnyomásra bárhol|
-|Megadome1|Óriás dóm||
-|MethanCapsule1|Metán patron|Metánt tartalmaz|
-|MicroPlastics|Mikroműanyag||
-|Minable-Neodymium|Neodímium||
-|Minable-Tungsten|Volfrám||
-|MultiBuild|Mikrocsip - Építés|Szereld fel ezt a mikrocsipet, hogy szerkezeteket és gépeket építhess. Billentyű: Q (alapértelmezett)|
-|MultiDeconstruct|Mikrocsip - Lebontás|Szereld fel ezt a mikrocsipet, hogy le tudd bontani a szerkezeteket. Szükséges a roncsok begyűjtéséhez is|
-|MultiToolCleaningGooChip1|Mikrocsip – Ragacs takarító T1|Lehetővé teszi a toxikus ragacs eltávolítását|
-|MultiToolCleaningGooChip2|Mikrocsip – ragacs takarító T2|Lehetővé teszi a toxikus ragacs gyorsabb eltávolítását|
-|MultiToolCleaningGooChip3|Mikrocsip – Ragacs takarító T3|Lehetővé teszi a toxikus ragacs gyorsabb eltávolítását|
-|MultiToolCleaningGooChip4|Mikrocsip – Ragacs takarító T4|Lehetővé teszi a toxikus ragacs gyorsabb eltávolítását|
-|MultiToolDeconstruct2|Mikrocsip - Lebontás T2|Lehetővé teszi a roncsokban lévő fejlettebb tárgyak lebontását|
-|MultiToolDeconstruct3|Mikrocsip - Lebontás T3|Tárgyak még gyorsabb lebontását teszi lehetővé|
-|MultiToolLight|Mikrocsip - Zseblámpa|Szereld fel ezt a mikrocsipet, hogy lámpaként is működjön a Kézi Mindenes. Roncsok belsejének felderítéséhez ajánlott.|
-|MultiToolLight2|Mikrocsip - Zseblámpa T2|Jobban világító zseblámpa mikrocsip|
-|MultiToolLight3|Mikrocsip - Zseblámpa T3|Mégjobban világító zseblámpa mikrocsip|
-|MultiToolMagnet1|Mikrocsip - Mágneses eszköz T1|Mágneses tárgyakat mozgathatsz a világban|
-|MultiToolMagnet2|Mikrocsip - Mágneses eszköz T2|Nagyobb mágneses tárgyakat mozgathatsz a világban|
-|MultiToolMagnet3|Mikrocsip - Mágneses eszköz T3|Nagyobb mágneses tárgyakat mozgathatsz a világban|
-|MultiToolMineSpeed1|Mikrocsip - Bányászati sebesség T1|Szereld fel ezt a mikrocsipet a bányászati idő csökkentéséhez|
-|MultiToolMineSpeed2|Mikrocsip - Bányászati sebesség T2|Szereld fel ezt a mikrocsipet a bányászati idő csökkentéséhez|
-|MultiToolMineSpeed3|Mikrocsip - Bányászati sebesség T3|Szereld fel ezt a mikrocsipet a bányászati idő csökkentéséhez|
-|MultiToolMineSpeed4|Mikrocsip - Bányászati sebesség T4|Szereld fel ezt a mikrocsipet a bányászati idő csökkentéséhez|
-|Mutagen1|Mutagén|Mutagén hatóanyag. Használd a DNS Manipulátorban|
-|Mutagen2|Mutagén T2|Erős mutagén hatóanyag.|
-|Mutagen3|Mutagén T3|Mutagenikus hatóanyag. Halak tenyésztéséhez használható az inkubátorban|
-|Mutagen4|Mutagén T4|Mutagenikus hatóanyag. Békák tenyésztéséhez használható az inkubátorban|
-|NitrogenCapsule1|Nitrogén kapszula|Nitrogént tartalmaz|
-|Obsidian|Obszidián||
-|Optimizer1|Optimalizáló|Találj és helyezz be biztosítékokat ebbe a közeli gépek teljesítményének fokozásához|
-|Optimizer2|Optimalizáló T2|Találj és helyezz be biztosítékokat ebbe a közeli gépek teljesítményének fokozásához|
-|OreBreaker1|Érczúzó T1|Bizonyos érceket zúz össze, hogy más érceket nyerjen ki belőlük|
-|OreBreaker2|Érczúzó T2|Bizonyos érceket zúz össze, hogy más érceket nyerjen ki belőlük|
-|OreBreaker3|Érczúzó T3|Bizonyos érceket zúz össze, hogy más érceket nyerjen ki belőlük|
-|OreExtractor1|Érckitermelő|Gyakori és - helyszíntől függően - ritkább érceket termel ki a talajból|
-|OreExtractor2|Érckitermelő T2|Gyakori, helyszíntől függően ritka és nagyon ritka érceket termel ki a talajból|
-|OreExtractor3|Érckitermelő T3|Csak a kiválasztott ércet termeli ki a talajból.|
-|Osmium|Ozmium||
-|OutsideLamp1|Kültéri lámpa|Kültéri fényforrás|
-|OxygenCapsule1|Oxigénpalack|Teljesen feltölti az oxigéntartályodat|
-|OxygenTank1|Oxigéntartály T1|Megnöveli az oxigéntartályod kapacitását|
-|OxygenTank2|Oxigéntartály T2|Megnöveli az oxigéntartályod kapacitását|
-|OxygenTank3|Oxigéntartály T3|Megnöveli az oxigéntartályod kapacitását|
-|OxygenTank4|Oxigéntartály T4|Megnöveli az oxigéntartályod kapacitását|
-|OxygenTank5|Oxigéntartály T5|Megnöveli az oxigéntartályod kapacitását|
-|Phosphorus|Foszfor||
-|Phytoplankton1|Fitoplanktonok|Használd az inkubátorban halak tenyésztéséhez|
-|Phytoplankton2|Fitoplanktonok B|Használd az inkubátorban halak tenyésztéséhez|
-|Phytoplankton3|Fitoplanktonok C|Használd az inkubátorban halak tenyésztéséhez|
-|Phytoplankton4|Fitoplanktonok D|Használd az inkubátorban halak tenyésztéséhez|
-|PinChip1|Mikrocsip – Recept kitűzés T1|Egy tárgy vagy termék receptjének kitűzése a kijelzőre. Kattints jobb egérgombbal a tárgyra az építés/gyártás képernyőkön a kitűzéshez vagy levételhez.|
-|PinChip2|Mikrocsip – Recept kitűzés T2|Akár több tárgy vagy termék receptjének kitűzése a kijelzőre. Kattints jobb egérgombbal az egyes tárgyakra az építés/gyártás képernyőkön a kitűzéshez vagy levételhez.|
-|PinChip3|Mikrocsip – Recept kitűzés T3|Akár több tárgy vagy termék receptjének kitűzése a kijelzőre. Kattints jobb egérgombbal az egyes tárgyakra az építés/gyártás képernyőkön a kitűzéshez vagy levételhez.|
-|PlanetaryDeliveryDepot1|Bolygóközi szállító depó|Építs egy szállító depót, hogy a szállító űrsiklók bizonyos tárgyakat ide szállítsanak más bolygókról. Lehetővé teszi a bolygóközi automatizálást.|
-|PlanetViewer1|Bolygó megjelenítő||
-|PlasmaCollector1|Plazmagyűjtő T1|Elfogja és összegyűjti a plazmagömböket|
-|PlasmaCollector2|Plazmagyűjtő T2|Gyorsabban elfogja és összegyűjti a plazmagömböket|
-|PlasmaCollector3|Plazmagyűjtő T3|Gyorsabban elfogja és összegyűjti a plazmagömböket|
-|PlasmaCollector4|Plazmagyűjtő T4|Gyorsabban elfogja és összegyűjti a plazmagömböket|
-|PlasticPolymer|Műanyag polimer||
-|pod|Lakótér|Egyszerű lakóhely, ami oxigént is biztosít|
-|Pod4x|Nagyméretű lakótér|Nagyobb méretű lakóhely|
-|Pod9xA|Lekerekített sarkú lakótér|3 x 3 lakótér lekerekített sarkokkal|
-|Pod9xB|Kibővített lakótér kupolával|3 x 3 lakótér kupolával|
-|Pod9xC|3x3 Lakótér|3x3 szögletes lakótér|
-|podAngle|Lakótér sarokelem||
-|PodUnderground|Földalatti lakótér|Építs egy létrát, ami egy földalatti helyiségbe vezet, ahonnan kiépíthetsz egy földalatti bázist|
-|Pooltable1|Biliárdasztal||
-|PortalGenerator1|Portál generátor|Távoli, egyedi tárgyakat tartalmazó roncsok eléréséhez|
-|Poster1|Poszter A||
-|Poster10|Poszter J||
-|Poster11|Poszter K||
-|Poster12|Poszter L||
-|Poster13|Poszter M||
-|Poster14|Poszter N||
-|Poster15|Poszter O||
-|Poster16|Poszter P||
-|Poster17|Poszter Q||
-|Poster18|Poszter R||
-|Poster2|Poszter B||
-|Poster3|Poszter C||
-|Poster4|Poszter D||
-|Poster5|Poszter E||
-|Poster6|Poszter F||
-|Poster7|Poszter G||
-|Poster8|Poszter H||
-|Poster9|Poszter I||
-|PristineMushroom|Ősi gomba||
+|Magnets1|Neodymium magnets|Magnets used to craft magnetic objects|
+|Magnets2|Neodymium super magnets|Magnets used to craft rare magnetic objects|
+|MapChip|Microchip - Map|Allows map to be displayed from anywhere|
+|Megadome1|Megadome||
+|MethanCapsule1|Methane cartridge|Contains methane|
+|MicroPlastics|Microplastics||
+|Minable-Neodymium|Neodymium||
+|Minable-Tungsten|Tungsten||
+|MultiBuild|Microchip - Construction|Equip this chip to be able to build structures by pressing the corresponding button|
+|MultiDeconstruct|Microchip - Deconstruction|Equip this chip to be able to deconstruct entities with your multitool. Needed to salvage wrecks.|
+|MultiToolCleaningGooChip1|Microchip - T1 Goo cleaning|Allows to remove toxic goo|
+|MultiToolCleaningGooChip2|Microchip - T2 Goo cleaning|Allows to remove toxic goo faster|
+|MultiToolCleaningGooChip3|Microchip - T3 Goo cleaning|Allows to remove toxic goo faster|
+|MultiToolCleaningGooChip4|Microchip - T4 Goo cleaning|Allows to remove toxic goo faster|
+|MultiToolDeconstruct2|Microchip - T2 Deconstruction|Allows you to deconstruct advanced items in wrecks|
+|MultiToolDeconstruct3|Microchip - T3 Deconstruction|Allows you to deconstruct items quicker|
+|MultiToolLight|Microchip - Torch|Equip this chip to add a light to your multitool. Needed to explore wrecks. Press F to toggle.|
+|MultiToolLight2|Microchip - T2 Torch|Better lighting microchip|
+|MultiToolLight3|Microchip - T3 Torch|Better lighting microchip|
+|MultiToolMagnet1|Microchip - T1 Magnetic tool|Allows to move magnetic objects in the world|
+|MultiToolMagnet2|Microchip – T2 Magnetic tool|Allows to move bigger magnetic objects in the world|
+|MultiToolMagnet3|Microchip – T3 Magnetic tool|Allows to move bigger magnetic objects in the world|
+|MultiToolMineSpeed1|Microchip - T1 Mining Speed|Equip this chip to reduce ore mining time|
+|MultiToolMineSpeed2|Microchip - T2 Mining Speed|Equip this chip to reduce ore mining time|
+|MultiToolMineSpeed3|Microchip - T3 Mining Speed|Equip this chip to reduce ore mining time|
+|MultiToolMineSpeed4|Microchip - T4 Mining Speed|Equip this chip to reduce ore mining time|
+|Mutagen1|Mutagen|Mutagenic agent. Use it in the DNA Manipulator.|
+|Mutagen2|T2 Mutagen|Strong mutagenic agent.|
+|Mutagen3|T3 Mutagen|Mutagenic agent. Can be used to create fish in the incubator|
+|Mutagen4|T4 Mutagen|Mutagenic agent. Can be used to create frogs in the incubator|
+|NitrogenCapsule1|Nitrogen cartridge|Contains nitrogen|
+|Obsidian|Obsidian||
+|Optimizer1|Machine optimizer|Find and insert fuses into this to boost the performance of nearby machines|
+|Optimizer2|T2 Machine Optimizer|Find and insert fuses into this to boost the performance of nearby machines|
+|OreBreaker1|T1 Ore Crusher|Breaks certain ores to extract multiple other ones from it|
+|OreBreaker2|T2 Ore Crusher|Breaks certain ores to extract multiple other ones from it|
+|OreBreaker3|T3 Ore Crusher|Breaks certain ores to extract multiple other ones from it|
+|OreExtractor1|Ore Extractor|Extracts ores from the ground depending on where it's placed|
+|OreExtractor2|T2 Ore Extractor|Extracts rarer ores from the ground|
+|OreExtractor3|T3 Ore Extractor|Extracts ores from the ground depending on user selection|
+|Osmium|Osmium||
+|OutsideLamp1|Outdoor lamp|Illuminates outside|
+|OxygenCapsule1|Oxygen capsule|Fully refills your oxygen tanks|
+|OxygenTank1|T1 Oxygen Tank|Increases your oxygen capacity|
+|OxygenTank2|T2 Oxygen Tank|Increases your oxygen capacity|
+|OxygenTank3|T3 Oxygen Tank|Increases your oxygen capacity|
+|OxygenTank4|T4 Oxygen Tank|Increases your oxygen capacity|
+|OxygenTank5|T5 Oxygen Tank|Increases your oxygen capacity|
+|Phosphorus|Phosphorus||
+|Phytoplankton1|Phytoplankton|Use it in the incubator to create fish.|
+|Phytoplankton2|Phytoplankton B|Use it in the incubator to create fish.|
+|Phytoplankton3|Phytoplankton C|Use it in the incubator to create fish.|
+|Phytoplankton4|Phytoplankton D|Use it in the incubator to create fish.|
+|PinChip1|Microchip - T1 Blueprint Pinning|Allows you to pin one crafting recipe. RMB on an item to pin its recipe. Do it again to clear it.|
+|PinChip2|Microchip - T2 Blueprint pinning|Allows you to pin more crafting recipes. RMB on an item to pin its recipe. Do it again to clear it.|
+|PinChip3|Microchip - T3 Blueprint pinning|Allows you to pin more crafting recipes. RMB on an item to pin its recipe. Do it again to clear it.|
+|PlanetaryDeliveryDepot1|Planetary Delivery Depot|Build a Delivery Depot on a planet to receive every item of a certain type from exchange shuttles coming from other planets. Allows to set automation between planets.|
+|PlanetViewer1|Planet viewer||
+|PlasmaCollector1|T1 Plasma collector|Absorbs and collects plasma orbs|
+|PlasmaCollector2|T2 Plasma collector|Absorbs and collects more plasma orbs|
+|PlasmaCollector3|T3 Plasma collector|Absorbs and collects plasma orbs quicker|
+|PlasmaCollector4|T4 Plasma collector|Absorbs and collects plasma orbs quicker|
+|PlasticPolymer|Plastic polymer||
+|pod|Living compartment|Basic habitat providing oxygen|
+|Pod4x|Big living compartment|Bigger living compartment|
+|Pod9xA|Rounded living compartment|3x3 Living compartment with rounded corners|
+|Pod9xB|Living compartment with dome|3x3 Living compartment with dome|
+|Pod9xC|3x3 Living compartment|3x3 Living compartment|
+|podAngle|Living compartment corner||
+|PodUnderground|Underground living compartment|Creates a ladder to an underground compartment from which you can build an underground base|
+|Pooltable1|Pool table||
+|PortalGenerator1|Portal generator|Allows you to reach distant wrecks with unique items to find|
+|Poster1|Poster A||
+|Poster10|Poster J||
+|Poster11|Poster K||
+|Poster12|Poster L||
+|Poster13|Poster M||
+|Poster14|Poster N||
+|Poster15|Poster O||
+|Poster16|Poster P||
+|Poster17|Poster Q||
+|Poster18|Poster R||
+|Poster2|Poster B||
+|Poster3|Poster C||
+|Poster4|Poster D||
+|Poster5|Poster E||
+|Poster6|Poster F||
+|Poster7|Poster G||
+|Poster8|Poster H||
+|Poster9|Poster I||
+|PristineMushroom|Pristine mushroom||
 |ProceduralInstanceGenerator|ProceduralInstanceGenerator||
-|ProceduralWreckContainer1|Tároló láda||
-|ProceduralWreckContainer2|Tároló láda||
-|ProceduralWreckSafe|Nagy Széf||
-|PulsarQuartz|Pulzár Kvarc|Hatalmas mennyiségű energiát tartalmazó kvarc|
-|PurificationCapsule|Tisztító kapszula|Teljesen megtisztít a toxikusságtól. Lehetővé teszi, hogy a toxikus területeken tovább tartózkodhass.|
-|PurificationGel|Tisztítógél||
-|PurifiedWater|Tiszta Víz|Biztonságos meginni|
-|QuartzCraftStation1|Kvarcgyártó állomás|Nagyerejű tárgyak készítésére használható|
-|QuasarQuartz|Kvazár Kvarc|Tetemes mennyiségű energiát tároló kvarc|
-|ReactivableDroneStation|Újraaktiválható drón állomás||
-|ReactivableFoodGenerator|Újraaktiválható gyártógép||
-|ReactivableLaunchPlatform2|Újraaktiválható rakétakilövő T2||
+|ProceduralWreckContainer1|Storage crate||
+|ProceduralWreckContainer2|Storage crate||
+|ProceduralWreckSafe|Big safe||
+|PulsarQuartz|Pulsar Quartz|Quartz containing tremendous amounts of energy|
+|PurificationCapsule|Purification capsule|Fully fills your toxic meter. Allows to explore toxic areas longer.|
+|PurificationGel|Purification gel||
+|PurifiedWater|Purified water|Can be drunk safely|
+|QuartzCraftStation1|Quartz craft station|Craft really powerful objects|
+|QuasarQuartz|Quasar Quartz|Quartz containing tremendous amounts of energy|
+|ReactivableDroneStation|Reactivatable drone station||
+|ReactivableFoodGenerator|Reactivatable rocket reactor maker||
+|ReactivableLaunchPlatform2|Reactivatable T2 Launch Platform||
 |ReactivableMagnetismStabilizer1|ReactivableMagnetismStabilizer1||
-|ReactivableOreExtractor2Aluminium|Újraaktiválható aluminium kinyerő||
-|ReactivableOreExtractor2Ice|Újraaktiválható jégkinyerő||
-|ReactivableOreExtractor2RocketReactor|Újraaktiválható rakétahajtómű gyártó||
-|RecyclingMachine|Újrahasznosító gép|A tárgyakat felbontja azon összetevőire, amiből annó készült, veszteségmentesen|
-|RecyclingMachine2|Újrahasznosító gép T2|Lebontja a tárgyakat alkotóelemeire veszteségmentesen|
-|RedPowder1|Robbanópor||
-|RocketAnimals1|Állatterjesztő rakéta|Globális generálási bónuszt ad az állatok bolygón való szétterjesztése által|
-|RocketAnimals2|Állatterjesztő rakéta T2|Globális generálási bónuszt ad az állatok bolygón való szétterjesztése által|
-|RocketBiomass1|Biomassza rakéta|Növeli a biomassza-termelés sebességét űrből szórt baktériumokkal és növeli a moha terjedését|
-|RocketBiomass2|Növény rakéta T2|Növeli a moha terjedési sebességét. Globális bónuszt ad baktériumok űrből történő szétszórásával.|
-|RocketDeparture1|Kivonási rakéta|Lehetővé teszi a bolygó elhagyását és a kaland befejezését|
-|RocketDrones1|Drón láthatósági rakéta|A drónok láthatóvá válnak a térkép képernyőn|
-|RocketHeat1|Aszteroida-terelő rakéta|Növeli a hőtermelés sebességét az egész bolygón és urán-tartalmú aszteroidákat vonz be|
-|RocketHeat2|Aszteroida-terelő rakéta T2|Növeli a hőtermelés sebességét az egész bolygón|
-|RocketInformations1|Térképinformációs rakéta|Megmutatja az érckitermelés lehetséges helyeit a térképen|
-|RocketInformations2|Térképinformációs rakéta T2|Megmutatja a térképen azon organikus helyszíneket, ahol az organikus nyersanyagok begyűjthetőek|
-|RocketInsects1|Rovarszóró rakéta|Növeli a rovarok terjedési sebességét űrből szórt lárvák segítségével|
-|RocketInsects2|Rovarszóró rakéta T2|Növeli a rovarok terjedési sebességét űrből szórt lárvák segítségével|
-|RocketMagneticStabilization1|Dyson magnetoszféra cella|A dyson magnetoszféra egy egysége, ami a bolygó stabilizálásához szükséges. Nagy mennyiség kell egy dyson magnetoszféra létrehozásához. Építsd meg egy rakéta kilövőállomáson.|
-|RocketMagneticStabilization2|Dyson magnetoszféra cella T2|A dyson magnetoszféra egy egysége, ami a bolygó stabilizálásához szükséges. Használd a kilövőállomás T2 verzióját az automatikus és nagy mennyiségű építéshez és űrbe juttatásához.|
-|RocketMap1|GPS műhold T1|A térkép képernyő megmutatja a hozzávetőleges helyzetedet|
-|RocketMap2|GPS műhold T2|A térkép képernyő részletesebben mutatja a környező területeket|
-|RocketMap3|GPS műhold T3|A térkép képernyő még részletesebben mutatja a környező területeket|
-|RocketMap4|GPS műhold T4|Jobb pozicionálást tesz lehetővé a térkép képernyőn. A térkép mozgathatóvá válik.|
-|RocketOxygen1|Magszóró rakéta|Növeli az oxigén-termelés sebességét az egész bolygón úgy, hogy növénymagokat terít szét az űrből|
-|RocketOxygen2|Oxigén rakéta T2|Növeli az oxigén-termelés sebességét az egész bolygón úgy, hogy növénymagokat terít szét az űrből|
-|RocketPressure1|Védelmi mágneses mező rakéta|Növeli a nyomás-generálás sebességét az egész bolygón és irídium-tartalmú aszteroidákat vonz be|
-|RocketPressure2|Védelmi mágneses mező rakéta T2|Növeli a nyomás-generálás sebességét az egész bolygón a mágneses mező védelme által|
-|RocketPurification1|Tisztító rakéta|Globális tisztítási bónuszt ad klór-dioxid légkörbe való szórásával|
-|RocketReactor|Rakétahajtómű|Hajtómű rakétákhoz|
-|RocketReactor2|Rakétahajtómű T2|Hajtómű rakétákhoz|
-|RocketToxicInformations1|Toxikus terület információs rakéta|Megmutatja a toxikus területeket a térképen|
-|RocketTravel1|Bolygóközi utazó rakéta|Lehetővé teszi a bolygók és holdak közötti személyes utazást a naprendszerben. A Kivonási platformon készíthető|
+|ReactivableOreExtractor2Aluminium|Reactivatable aluminium extractor||
+|ReactivableOreExtractor2Ice|Reactivatable ice extractor||
+|ReactivableOreExtractor2RocketReactor|Reactivatable crafting machine||
+|RecyclingMachine|Recycling machine|Breaks items down into their core components|
+|RecyclingMachine2|T2 Recycling machine|Breaks items down into their core components|
+|RedPowder1|Explosive powder||
+|RocketAnimals1|Animals spreader rocket|Gives a GLOBAL generation bonus by spreading animals around the planet|
+|RocketAnimals2|T2 Animals spreader rocket|Gives a GLOBAL generation bonus by spreading animals around the planet|
+|RocketBiomass1|Plant Rocket|Increases moss spread. Gives a GLOBAL generation bonus by spreading bacteria from outer space.|
+|RocketBiomass2|T2 Plant Rocket|Increases moss spread. Gives a GLOBAL generation bonus by spreading bacteria from outer space.|
+|RocketDeparture1|Extraction rocket|Allows to leave the planet and conclude your journey|
+|RocketDrones1|Drone visualization rocket|Displays drones on the mapping screen|
+|RocketHeat1|Asteroid attraction rocket|Attracts uranium asteroids. Gives a GLOBAL heat generation bonus|
+|RocketHeat2|T2 Asteroid attraction rocket|Gives a GLOBAL heat generation bonus|
+|RocketInformations1|Map information rocket|Displays ore extraction zones on the map|
+|RocketInformations2|T2 Map information rocket|Adds the location of organic things that can be fished or harvested on the map|
+|RocketInsects1|Insect spreader rocket|Gives a GLOBAL generation bonus by spreading insects from outer space|
+|RocketInsects2|T2 Insect spreader rocket|Gives a GLOBAL generation bonus by spreading insects from outer space|
+|RocketMagneticStabilization1|Dyson magnetosphere's cell|A unit of the dyson magnetosphere required to stabilize the planet. A high number is required to create a dyson magnetosphere. Craft it on a rocket launch platform.|
+|RocketMagneticStabilization2|T2 Dyson magnetosphere's cell|A unit of the dyson magnetosphere required to stabilize the planet. Use a T2 launch platform to automatically craft them and send a large quantity into space.|
+|RocketMap1|T1 GPS Satellite|Provides geolocation to the mapping screen|
+|RocketMap2|T2 GPS Satellite|Provides better geolocation to the mapping screen|
+|RocketMap3|T3 GPS Satellite|Provides better geolocation to the mapping screen|
+|RocketMap4|T4 GPS Satellite|Provides better geolocation to the mapping screen. Allows you to move the map.|
+|RocketOxygen1|Seed spreader rocket|Gives a GLOBAL generation bonus by spreading seeds from outer space|
+|RocketOxygen2|T2 Oxygen Rocket|Gives a GLOBAL generation bonus by spreading seeds from outer space|
+|RocketPressure1|Magnetic field protection rocket|Attracts iridium asteroids. Gives a GLOBAL generation bonus by protecting the magnetic field|
+|RocketPressure2|T2 Magnetic field protection rocket|Gives a GLOBAL pressure generation bonus by protecting the magnetic field|
+|RocketPurification1|Purification rocket|Gives a GLOBAL generation bonus by spreading chlorine dioxide in the atmosphere|
+|RocketReactor|Rocket Engine|Rocket engine|
+|RocketReactor2|T2 Rocket Engine|Rocket engine|
+|RocketToxicInformations1|Toxic area information rocket|Displays toxic areas on your map|
+|RocketTravel1|Interplanetary travel rocket|Allows to travel between planets and moons of your solar system. Can be crafted in the extraction platform|
 |RockExplodable|RockExplodable||
-|Rod-alloy|Szuperötvözet rúd|Tömörített szuperötvözet|
-|Rod-aluminium|Alumínium Rúd|Extrém tömör Alumínium|
-|Rod-amber|Borostyán Rúd|Extrém tömör Borostyán|
-|Rod-cobalt|Kobalt Rúd|Extrém tömör Kobalt|
-|Rod-iridium|Irídium rúd|Tömörített irídium|
-|Rod-iron|Vas Rúd|Extrém tömör Vas|
-|Rod-magnesium|Magnézium Rúd|Extrém tömör Magnézium|
-|Rod-obsidian|Obszidián Rúd|Extrém tömör Obszidián|
-|Rod-osmium|Ozmium rúd|Tömörített ozmium|
-|Rod-phosphorus|Foszfor Rúd|Extrém tömör Foszfor|
-|Rod-plastic|Műanyag-rúd||
-|Rod-selenium|Szelén Rúd|Extrém tömör Szelén|
-|Rod-silicon|Szilícium Rúd|Extrém tömör Szilícium|
-|Rod-sulfur|Kén Rúd|Extrém tömör Kén|
-|Rod-titanium|Titán Rúd|Extrém tömör Titán|
-|Rod-tungsten|Volfrám-rúd||
-|Rod-uranium|Urán rúd|Tömörített urán|
-|Rod-zeolite|Zeolit Rúd|Extrém tömör Zeolit|
-|ScreenBiomass|Biomassza képernyő|Információt jelenít meg a biomasszáról|
-|ScreenEnergy|Képernyő - Energiaszintek|Információkat jelenít meg az energiafelhasználásról|
-|ScreenMagnetism1|Képernyő - Mágneses stabilizáció|Információkat jelenít meg a bolygó mágneses stabilizációjáról|
-|ScreenMap1|Képernyő - Térkép|Megjeleníti a környező terület térképét|
-|ScreenMessage|Képernyő - Üzenetek|Megjeleníti a kommunikációs antenna által vett adásokat|
-|ScreenRockets|Képernyő - Rakéta információk|A pályára állított rakétákról ad információt|
-|ScreenSystem1|Naprendszer képernyő|Információt gyűjt a közeli bolygókról. Szükséges más bolygók felfedezéséhez.|
-|ScreenTerraformation|Képernyő - Terraformálás|Információkat jelenít meg a terraformálás haladásáról|
-|ScreenTerraStage|Képernyő - Folyamat|Megjeleníti a bolygó terraformálásának haladását a folyamat különféle szakaszaiban|
-|ScreenToxic1|Képernyő – Toxikusság|A bolygó toxikusságáról és tisztaságáról mutat információt|
-|ScreenUnlockables|Képernyő - Tervrajzok|Információkat jelenít meg az új tervrajzokról és azok feloldásáról|
-|Seed0|Lirma mag||
-|Seed0Growable|Lirma növény||
-|Seed1|Shanga mag||
-|Seed10Humble|Furteo mag||
+|Rod-alloy|Super Alloy Rod|Extremely condensed Super Alloy|
+|Rod-aluminium|Aluminium Rod|Extremely condensed Aluminium|
+|Rod-amber|Amber Rod|Extremely condensed Amber|
+|Rod-cobalt|Cobalt Rod|Extremely condensed Cobalt|
+|Rod-iridium|Iridium Rod|Extremely condensed Iridium|
+|Rod-iron|Iron Rod|Extremely condensed Iron|
+|Rod-magnesium|Magnesium Rod|Extremely condensed Magnesium|
+|Rod-obsidian|Obsidian Rod|Extremely condensed Obsidian|
+|Rod-osmium|Osmium Rod|Extremely condensed Osmium|
+|Rod-phosphorus|Phosphorus Rod|Extremely condensed Phosphorus|
+|Rod-plastic|Plastic Rod||
+|Rod-selenium|Selenium Rod|Extremely condensed Selenium|
+|Rod-silicon|Silicon Rod|Extremely condensed Silicon|
+|Rod-sulfur|Sulfur Rod|Extremely condensed Sulfur|
+|Rod-titanium|Titanium Rod|Extremely condensed Titanium|
+|Rod-tungsten|Tungsten Rod||
+|Rod-uranium|Uranium Rod|Extremely condensed Uranium|
+|Rod-zeolite|Zeolite Rod|Extremely condensed Zeolite|
+|ScreenBiomass|Biomass screen|Displays information about biomass|
+|ScreenEnergy|Screen - Energy levels|Displays information about energy consumption|
+|ScreenMagnetism1|Screen - Magnetic stabilization|Displays information about the magnetic stabilization of the planet|
+|ScreenMap1|Screen - Mapping|Shows a map of the surrounding area|
+|ScreenMessage|Screen - Transmissions|Displays transmissions received by the communication antenna|
+|ScreenRockets|Screen – Orbital information|Displays information about rockets sent into orbit|
+|ScreenSystem1|Solar system screen|Allows to gather informations on nearby planets. Required to explore other planets.|
+|ScreenTerraformation|Screen - Terraformation|Displays information about terraformation|
+|ScreenTerraStage|Screen - Progress|Displays your progress on the different terraformation stages|
+|ScreenToxic1|Screen – Toxicity|Displays information about toxicity and purification of the planet|
+|ScreenUnlockables|Screen - Blueprints|Displays information about new blueprints and how to unlock them|
+|Seed0|Lirma Seed||
+|Seed0Growable|Lirma Plant||
+|Seed1|Shanga Seed||
+|Seed10Humble|Furteo Seed||
 |Seed10HumbleGrowable|Seed10HumbleGrowable||
-|Seed11Humble|Humblea mag||
+|Seed11Humble|Humblea Seed||
 |Seed11HumbleGrowable|Seed11HumbleGrowable||
-|Seed1Growable|Shanga növény||
-|Seed2|Pestera mag||
-|Seed2Growable|Pestera növény||
-|Seed3|Nulna mag||
-|Seed3Growable|Nulna növény||
-|Seed4|Tuska mag||
-|Seed4Growable|Tuska növény||
-|Seed5|Orema mag||
-|Seed5Growable|Omera növény||
-|Seed6|Volnus mag||
-|Seed6Growable|Volnus növény||
-|Seed7Humble|Snepea mag||
+|Seed1Growable|Shanga Plant||
+|Seed2|Pestera Seed||
+|Seed2Growable|Pestera Plant||
+|Seed3|Nulna Seed||
+|Seed3Growable|Nulna Plant||
+|Seed4|Tuska Seed||
+|Seed4Growable|Tuska Plant||
+|Seed5|Orema plant||
+|Seed5Growable|Seed5Growable||
+|Seed6|Volnus plant||
+|Seed6Growable|Seed6Growable||
+|Seed7Humble|Snepea Seed||
 |Seed7HumbleGrowable|Seed7HumbleGrowable||
-|Seed8Humble|Brelea mag||
+|Seed8Humble|Brelea Seed||
 |Seed8HumbleGrowable|Seed8HumbleGrowable||
-|Seed9Humble|Seleus mag||
+|Seed9Humble|Seleus Seed||
 |Seed9HumbleGrowable|Seed9HumbleGrowable||
-|SeedGold|Aranymag||
-|SeedGoldGrowable|Arany növény||
-|SeedSpreader1|Virágmag szóró|Helyezz be virágmagokat a környező kis terület virágba borításához|
-|SeedSpreader2|Virágmag szóró T2|Helyezz be virágmagokat a környező kis terület virágba borításához|
-|Selenium|Szelén||
-|Server1|Szerver||
-|Shelves1|Polcok||
-|Shower1|Tusoló||
-|Sign|Tábla||
-|Silicon|Szilícium||
-|Silk|Selyem|Anyagok létrehozására használható|
-|SilkGenerator|Selyem generátor|Selymet termel|
-|SilkWorm|Selyemhernyó||
-|Skin-01|Comto Űrruha||
-|Skin-02|Blasto Űrruha||
-|Skin-03|Primo Űrruha||
-|Skin-04|Goldeo Űrruha||
-|Skin-05|Scifo Űrruha||
-|Skin-06|Cipto Űrruha||
-|Skin-07|Beteo Űrruha||
-|Skin-08|Tureo Űrruha||
-|Skin-09|Fablo Űrruha||
-|Skin-10|Tubio Űrruha||
-|Skin-11|Vateo Űrruha||
-|Skin-12|Widio Űrruha||
-|Skin-13|Mekio Űrruha||
-|Skin-14|Abyso Űrruha||
-|Skin-15|Ettio Űrruha||
-|Skin-16|Plesao Űrruha||
-|Skin-17|Rorao Űrruha||
-|Skin-18|Starforma Űrruha||
-|Skin-19|Glitx Űrruha||
-|Skin-20|Colonnya Űrruha||
-|Skin-21|Sunsio Űrruha||
-|Skin-22|Goox Űrruha||
-|Skin-23|Alij Űrruha||
-|Skin-24|Stellarcheo űrruha||
-|Skin-25|Smuggs űrruha||
-|Skin-26|Eclaris űrruha||
-|SkinDisplayer|Űrruha próbabábu|Helyezz bele egy űrruhát a bemutatáshoz|
-|SmartFabric|Okosszövet|Színezhető tárgyak készítéséhez|
-|Sofa|Kanapé||
-|SofaAngle|Ívelt kanapé||
-|SofaAngleColored|Színezhető sarok pamlag||
-|SofaColored|Színezhető kanapé|Kattints a kanapéra a szín megváltoztatásához|
-|SolarQuartz|Szolár Kvarc|Tetemes mennyiségű energiát tároló kvarc|
+|SeedGold|Golden Seed||
+|SeedGoldGrowable|Golden Plant||
+|SeedSpreader1|Flower Spreader|Insert a seed in this to grow flowers on a small outdoor area.|
+|SeedSpreader2|T2 Flower Spreader|Insert a seed in this to grow flowers on a small outdoor area.|
+|Selenium|Selenium||
+|Server1|Server||
+|Shelves1|Shelves||
+|Shower1|Shower||
+|Sign|Sign||
+|Silicon|Silicon||
+|Silk|Silk|Used to create materials|
+|SilkGenerator|Silk generator|Produces silk|
+|SilkWorm|Silkworm||
+|Skin-01|Spacesuit Comto||
+|Skin-02|Spacesuit Blasto||
+|Skin-03|Spacesuit Primo||
+|Skin-04|Spacesuit Goldeo||
+|Skin-05|Spacesuit Scifo||
+|Skin-06|Spacesuit Cipto||
+|Skin-07|Spacesuit Beteo||
+|Skin-08|Spacesuit Tureo||
+|Skin-09|Spacesuit Fablo||
+|Skin-10|Spacesuit Tubio||
+|Skin-11|Spacesuit Vateo||
+|Skin-12|Spacesuit Widio||
+|Skin-13|Spacesuit Mekio||
+|Skin-14|Spacesuit Abyso||
+|Skin-15|Spacesuit Ettio||
+|Skin-16|Spacesuit Plesao||
+|Skin-17|Spacesuit Rorao||
+|Skin-18|Spacesuit Starforma||
+|Skin-19|Spacesuit Glitx||
+|Skin-20|Spacesuit Colonnya||
+|Skin-21|Spacesuit Sunsio||
+|Skin-22|Spacesuit Goox||
+|Skin-23|Spacesuit Alij||
+|Skin-24|Spacesuit Stellarcheo||
+|Skin-25|Spacesuit Smuggs||
+|Skin-26|Spacesuit Eclaris||
+|SkinDisplayer|Spacesuit Displayer|Insert a space suit to set it on display|
+|SmartFabric|Smart fabric|Used for customizable items|
+|Sofa|Sofa||
+|SofaAngle|Corner sofa||
+|SofaAngleColored|Customizable corner sofa||
+|SofaColored|Customizable sofa|Press it to change it's color|
+|SolarQuartz|Solar Quartz|Quartz containing tremendous amounts of energy|
 |SpaceMultiplierAnimals|SpaceMultiplierAnimals||
 |SpaceMultiplierBiomass|SpaceMultiplierBiomass||
-|SpaceMultiplierHeat|Hőmérséklet-szorzó||
+|SpaceMultiplierHeat|Space heat multiplier||
 |SpaceMultiplierInsects|SpaceMultiplierInsects||
 |SpaceMultiplierMagneticStabilization|SpaceMultiplierMagneticStabilization||
-|SpaceMultiplierOxygen|Oxigén-szorzó||
+|SpaceMultiplierOxygen|Space oxygen multiplier||
 |SpaceMultiplierPlants|SpaceMultiplierPlants||
-|SpaceMultiplierPressure|Nyomás-szorzó||
+|SpaceMultiplierPressure|Space pressure multiplier||
 |SpaceMultiplierPurification|SpaceMultiplierPurification||
-|Stairs|Kültéri lépcső|A megfelelő eszköz, hogy magasabbra juss|
-|StarformContainer|Starform Láda||
-|StarformEffigie1|Starform Figura||
-|StarformEffigie2|Starform Figura||
-|StarformEffigie3|Starform Figura||
-|StarformEffigie4|Starform Figura||
-|StarformEffigie5|Starform Figura||
-|StarformEffigie6|Starform Figura||
-|Sulfur|Kén|Sulfur|
-|Table1|Nagy asztal||
-|TableSmall|Asztal||
-|TableSmall2|Kis asztal||
-|TableSmall3|Üvegasztal||
-|Teleporter1|Teleportáló|Teleportál a helyek között.|
-|TerraTokens100|Terra Zsetonok : 100||
-|TerraTokens1000|Terra Zsetonok : 1000||
-|TerraTokens500|Terra Zsetonok : 500||
-|TerraTokens5000|Terra Zsetonok : 5000||
-|Titanium|Titán||
-|Toilet1|WC||
-|ToxicGoo|Toxikus Ragacs|Helyezd be ezt egy detoxifikáló gépbe mikroműanyagok kinyeréséhez|
-|ToxicityAmmo|Toxikus tüzérségi lövedék|Sokat kell készítened belőle az üzleti partnerség beteljesítéséhez|
-|ToxicityAmmoPack|Toxikus tüzérségi lövedék raklap|Helyezz 25 darabot ebből a kivonási rakétába az üzleti partnerség beteljesítéséhez|
-|ToxicityDiorama1|Terraformálási Dioráma A|Az eredeti Planet Crafter program kutatói által létrehozott dioráma|
-|ToxicityDiorama2|Terraformálási Dioráma B|Az eredeti Planet Crafter program kutatói által létrehozott dioráma|
-|ToxicityMedecine|Ősi tisztító balzsam|Sokat kell készítened belőle az üzleti partnerség beteljesítéséhez|
-|ToxicityMedecinePack|Ősi tisztító balzsam csomag|Helyezz 25 darabot ebből a kivonási rakétába az üzleti partnerség beteljesítéséhez|
-|ToxicRefinementCraftStation1|Gyártó állomás - finomítás|Toxikussághoz kapcsolódó gyártó állomás|
-|ToxicSpores|Toxikus Spórák|Helyezd be ezt egy detoxifikáló gépbe klór-dioxid kinyeréséhez|
-|ToxicWater|Toxikus Víz|Helyezd be ezt egy detoxifikáló gépbe tiszta víz kinyeréséhez|
-|ToxicWaterCollector1|Toxikus Vízgyűjtő T1|Helyezd ezt egy toxikus vízfelületre a toxikus víz kinyeréséhez és a víz megtisztításához. Amint megtisztul a víz, a gép többé nem nyer ki toxikus vizet.|
-|ToxicWaterCollector2|Toxikus Vízgyűjtő T2|Helyezd ezt egy toxikus vízfelületre a toxikus víz kinyeréséhez és a víz megtisztításához. Amint megtisztul a víz, a gép többé nem nyer ki toxikus vizet.|
-|ToxicWaterCollector3|Toxikus Vízgyűjtő T3|Helyezd ezt egy toxikus vízfelületre a toxikus víz kinyeréséhez és a víz megtisztításához. Amint megtisztul a víz, a gép többé nem nyer ki toxikus vizet.|
-|ToxicZoneHudDisplayer|Mikrocsip - Toxikus terület információk|Megmutatja, mennyi toxikus ragacs maradt abban a zónában, ahol vagy|
-|ToxicZoneHudDisplayer2|Mikrocsip - Toxikus terület információk T2|Megmutatja a legközelebbi toxikus ragacs távolságát a képernyőn|
-|Toxins|Toxinok||
-|ToxinsFilter1|Toxin szűrő T1|Tovább maradhatsz a toxikus területeken|
-|ToxinsFilter2|Toxin szűrő T2|Mégtovább maradhatsz a toxikus területeken|
-|ToxinsFilter3|Toxin szűrő T3|Mégtovább maradhatsz a toxikus területeken|
-|TradePlatform1|Űrkereskedelmi rakétaindító|Rakétákat indít az űrbe, hogy Terra Zsetonokkal és/vagy a rendelt tárgyakkal térjen vissza. Új receptek és tárgyak feloldására is használható.|
-|TrashAluminiumScraps1|Aluminium hulladék||
-|Trashcan1|Kuka||
-|TrashElectronics1|Elektronikus hulladék||
-|TrashMetalsCanisters1|Fémhulladék||
-|TrashMetalsScraps1|Fémhulladék||
-|TrashUraniumScraps1|Uránium hulladék||
-|Treadmill1|Futópad||
+|Stairs|Outdoor stairs|A good way to reach new heights|
+|StarformContainer|Starform Crate||
+|StarformEffigie1|Starform Effigy||
+|StarformEffigie2|Starform Effigy||
+|StarformEffigie3|Starform Effigy||
+|StarformEffigie4|Starform Effigy||
+|StarformEffigie5|Starform Effigy||
+|StarformEffigie6|Starform Effigy||
+|Sulfur|Sulfur|Sulfur|
+|Table1|Big table||
+|TableSmall|Table||
+|TableSmall2|Small table||
+|TableSmall3|Glass table||
+|Teleporter1|Teleporter|Teleports you between places.|
+|TerraTokens100|Terra Tokens: 100||
+|TerraTokens1000|Terra Tokens: 1000||
+|TerraTokens500|Terra Tokens: 500||
+|TerraTokens5000|Terra Tokens: 5000||
+|Titanium|Titanium||
+|Toilet1|Toilet||
+|ToxicGoo|Toxic Goo|Insert this in a detoxification machine to extract microplastics|
+|ToxicityAmmo|Toxic artillery shell|You will need to create a lot of it to fulfill a commercial partnership|
+|ToxicityAmmoPack|Toxic artillery shells pack|Place 25 of this in the extraction rocket to be able to fulfill a commercial partnership|
+|ToxicityDiorama1|Terraforming Diorama A|A diorama created by the Planet Crafter program original researchers|
+|ToxicityDiorama2|Terraforming Diorama B|A diorama created by the Planet Crafter program original researchers|
+|ToxicityMedecine|Pristine purifying balm|You will need to create a lot of it to fulfill a commercial partnership|
+|ToxicityMedecinePack|Pristine purifying balms pack|Place 25 of this in the extraction rocket to be able to fulfill a commercial partnership|
+|ToxicRefinementCraftStation1|Craft Station - refinement|Toxic related crafting station|
+|ToxicSpores|Toxic Spores|Insert this in a detoxification machine to extract chlorine dioxide|
+|ToxicWater|Toxic water|Insert this in a detoxification machine to extract purified water|
+|ToxicWaterCollector1|T1 Toxic Water Collector|Place this on a toxic water surface to extract all the toxic water and purify the water. This will stop extracting toxic water once the water surface is completely clean.|
+|ToxicWaterCollector2|T2 Toxic Water Collector|Place this on a toxic water surface to extract all the toxic water and purify the water. This will stop extracting toxic water once the water surface is completely clean.|
+|ToxicWaterCollector3|T3 Toxic Water Collector|Place this on a toxic water surface to extract all the toxic water and purify the water. This will stop extracting toxic water once the water surface is completely clean.|
+|ToxicZoneHudDisplayer|Microchip - Toxic Areas Informations|Displays the number of toxic goo remaining when you are in a toxic area|
+|ToxicZoneHudDisplayer2|Microchip - T2 Toxic Areas Informations|Displays the distance to the closest goo on your screen|
+|Toxins|Toxins||
+|ToxinsFilter1|T1 Toxins Filter|Allows to stay longer in toxic areas|
+|ToxinsFilter2|T2 Toxins Filter|Allows to stay even longer in toxic areas|
+|ToxinsFilter3|T3 Toxins Filter|Allows to stay even longer in toxic areas|
+|TradePlatform1|Trade space rocket|Allows you to send rockets into space to gain Terra Tokens. Can be used to unlock new recipes and items.|
+|TrashAluminiumScraps1|Aluminum scraps||
+|Trashcan1|Trash can||
+|TrashElectronics1|Electronics scraps||
+|TrashMetalsCanisters1|Metal scraps||
+|TrashMetalsScraps1|Metal scraps||
+|TrashUraniumScraps1|Uranium scraps||
+|Treadmill1|Treadmill||
 |Tree0Growable|Tree0Growable||
-|Tree0Seed|Iterra famag||
+|Tree0Seed|Iterra tree seed||
 |Tree10Growable|Tree10Growable||
-|Tree10Seed|Rosea famag||
+|Tree10Seed|Rosea tree seed||
 |Tree11Growable|Tree11Growable||
-|Tree11Seed|Lillia famag||
+|Tree11Seed|Lillia tree seed||
 |Tree12Growable|Tree12Growable||
-|Tree12Seed|Prunea famag||
+|Tree12Seed|Prunea tree seed||
 |Tree13Growable|Tree13Growable||
-|Tree13Seed|Ruberu famag||
+|Tree13Seed|Ruberu tree seed||
 |Tree14Growable|Tree14Growable||
-|Tree14Seed|Malissea famag||
+|Tree14Seed|Malissea tree seed||
 |Tree15Growable|Tree15Growable||
-|Tree15Seed|Redwo famag||
+|Tree15Seed|Redwo tree seed||
 |Tree16Growable|Tree16Growable||
-|Tree16Seed|Pamelia famag||
+|Tree16Seed|Pamelia tree seed||
 |Tree17Growable|Tree17Growable||
-|Tree17Seed|Detoxo famag||
+|Tree17Seed|Detoxo tree seed||
 |Tree18Growable|Tree18Growable||
-|Tree18Seed|Brojo famag||
+|Tree18Seed|Brojo tree seed||
 |Tree19Growable|Tree19Growable||
-|Tree19Seed|Levita famag||
+|Tree19Seed|Levita tree seed||
 |Tree1Growable|Tree1Growable||
-|Tree1Seed|Linifolia famag||
+|Tree1Seed|Linifolia tree seed||
 |Tree2Growable|Tree2Growable||
-|Tree2Seed|Aleatus famag||
+|Tree2Seed|Aleatus tree seed||
 |Tree3Growable|Tree3Growable||
-|Tree3Seed|Cernea famag||
+|Tree3Seed|Cernea tree seed||
 |Tree4Growable|Tree4Growable||
-|Tree4Seed|Elegea famag||
+|Tree4Seed|Elegea tree seed||
 |Tree5Growable|Tree5Growable||
-|Tree5Seed|Humelora famag||
+|Tree5Seed|Humelora tree seed||
 |Tree6Growable|Tree6Growable||
-|Tree6Seed|Aemora famag||
+|Tree6Seed|Aemora tree seed||
 |Tree7Growable|Tree7Growable||
-|Tree7Seed|Pleom famag||
+|Tree7Seed|Pleom tree seed||
 |Tree8Growable|Tree8Growable||
-|Tree8Seed|Soleus famag||
+|Tree8Seed|Soleus tree seed||
 |Tree9Growable|Tree9Growable||
-|Tree9Seed|Shreox famag||
-|TreePlanter|Facserép|Helyezz bele famagvat egy tő fa növesztéséhez|
-|TreePlanter2|Bonzaï cserép||
-|TreePlanter3|Óriás facserép|Helyezz be egy famagot egy óriás fa növesztéséhez|
-|TreeRoot|Fa kéreg||
-|TreeSpreader0|Faültető|Helyezz be famagot a faültetéshez. Vízfelszínre kell építeni|
-|TreeSpreader1|Faültető T2|Helyezz be famagot a faültetéshez|
-|TreeSpreader2|Faültető T3|Helyezz be famagot a faültetéshez|
-|Uranim|Urán||
-|Uraninite|Uraninit|Helyezd bele egy Érczúzóba a ritka ércek kinyeréséhez|
-|Vault1|Széf||
-|Vegetable0Growable|Padlizsán|Feltölti az életerődet|
-|Vegetable0Seed|Padlizsán mag|Űrpadlizsán magvak. Helyezd egy Élelmiszer-termesztőbe|
-|Vegetable1Growable|Tök|Feltölti az életerődet|
-|Vegetable1Seed|Tökmag|Űrtök magvak. Helyezd egy Élelmiszer-termesztőbe|
-|Vegetable2Growable|Bab|Feltölti az életerődet|
-|Vegetable2Seed|Babszem|Űrbabszemek. Helyezd egy Élelmiszer-termesztőbe|
-|Vegetable3Growable|Gomba|Feltölti az életerődet|
-|Vegetable3Seed|Gombaspóra|Űrgomba spórák. Helyezd egy Élelmiszer-termesztőbe|
-|VegetableGrower1|Élelmiszer-termesztő|Élelmiszert termeszt|
-|VegetableGrower2|Élelmiszer-termesztő T2|Gyorsabban termeszti az élelmiszert|
-|Vegetube1|Növénynevelő T1|Helyezz bele növénymagot oxigén előállításához|
-|Vegetube2|Növénynevelő T2|Helyezz bele növénymagot oxigén előállításához|
-|VegetubeOutside1|Növénynevelő T3|Helyezz bele növénymagot oxigén előállításához|
-|VehicleBeacon1|Jármű - Helyzetjelző|Helyzetjelzőt ad a jármű poziciójának mutatásához|
-|VehicleCrafter1|Jármű állomás|Jármű és jármű-fejlesztések készítésére szolgál|
-|VehicleEquipmentSize1|Jármű – Felszerelés tárhely T1|Megnöveli a felszerelés-helyek számát|
-|VehicleEquipmentSize2|Jármű – Felszerelés tárhely T2|Megnöveli a felszerelés-helyek számát|
-|VehicleInventorySize1|Jármű – Tárhely T1|Megnöveli a tárhely méretét|
-|VehicleInventorySize2|Jármű – Tárhely T2|Megnöveli a tárhely méretét|
-|VehicleInventorySize3|Jármű – Tárhely T3|Megnöveli a tárhely méretét|
-|VehicleJetpack1|Járműrakéta|Add a járművedhez ezt a csipet, hogy lebeghessen a talaj felett.|
-|VehicleLights1|Jármű - Világítás T1|Világítás hozzáadása|
-|VehicleLights2|Jármű - Világítás T2|Jobb világítás|
-|VehicleLogistic1|Jármű – Logisztika|Bekapcsolja a jármű tárolóját a logisztikai hálózatba|
-|VehicleOxygen1|Jármű – Korlátlan oxigén|Lélegezhetsz a járműben|
-|VehicleSpeed1|Jármű – Sebesség növelés T1|Sebesség növelése|
-|VehicleSpeed2|Jármű – Sebesség növelés T2|Sebesség növelése|
-|VehicleSpeed3|Jármű – Sebesség növelés T3|Sebesség növelése|
-|VehicleSpeed4|Jármű – Sebesség növelés T4|Sebesség növelése|
-|VehicleTruck|Jármű – Rover|Egy jármű, amivel utazhatsz|
-|VendingMachine1|Árusító automata||
-|WallInside|Belső fal|Belső fal a lakóterekhez|
-|wallplain|Sima fal||
-|WallWaterLife|Vizi életforma fal||
-|WardenArtefact1|Ősi civilizáció műtárgya|Ritka ősi civilizációs műtárgy. Hasznos lehet a jövőben, tartsd biztos helyen.|
-|WardenAustel|Gondviselő oltára||
-|WardenDecipheringCodex|Őrzők Visszafejtő Kódexe|Az Őrzők visszafejtő kódexe. Lehetővé teszi az Őrzők tudásának teljes megértését. Helyezd el a kivonási platformban, hogy csatlakozhass a tudósokhoz.|
-|WardenKey|Gondviselő kulcsa|Ezzel a rejtélyes tárgyal talán mechanizmusokat lehet működtetni.|
-|WardensChip|Gondviselő kulcs érzékelő|Szereld fel ezt a csipet a gondviselők rejtett struktúráinak felfedezéséhez|
-|WaterBottle1|Vizespalack|Teljesen kioltja a szomjadat|
-|WaterCollector1|Vízgyűjtő - légkörből|Automatikusan kinyeri a vizet a légkörben lévő vízpárából|
-|WaterCollector2|Vízgyűjtő - tavakból|Megszűri és összegyűjti a vizet a tavakból|
-|WaterFilter|Vízszűrő|Közvetlenül ihatsz a tavakból|
-|WaterLifeCollector1|Vízi életforma gyűjtő|Fitoplanktonokat és halikrát gyűjt a helytől függően|
-|window|Lakótér ablak|Üvegfal lakóterekhez|
-|WindTurbine1|Szélturbina T2||
-|WreckEntryLocked1|Hozzáférési Konzol||
-|WreckEntryLocked2|Hozzáférési Konzol||
-|WreckFusionGenerator|Fúziós reaktor||
-|wreckpilar|Roncsok||
+|Tree9Seed|Shreox tree seed||
+|TreePlanter|Tree pot|Insert a tree seed to grow a single tree|
+|TreePlanter2|Bonzaï pot||
+|TreePlanter3|Giant trees pot|Insert a tree seed to grow a single giant tree|
+|TreeRoot|Tree bark||
+|TreeSpreader0|Tree Spreader|Insert a tree seed in this to grow your first trees. Place on a water surface|
+|TreeSpreader1|T2 Tree Spreader|Insert a tree seed in this to grow trees|
+|TreeSpreader2|T3 Tree Spreader|Insert a tree seed in this to grow trees|
+|Uranim|Uranium||
+|Uraninite|Uraninite|Insert this in an ore breaker to extract rare ores|
+|Vault1|Safe Vault||
+|Vegetable0Growable|Eggplant|Restores health|
+|Vegetable0Seed|Eggplant seeds|Space eggplant seeds. Insert in a Food Grower|
+|Vegetable1Growable|Squash|Restores health|
+|Vegetable1Seed|Squash seeds|Space squash seeds. Insert in a Food Grower|
+|Vegetable2Growable|Beans|Restores health|
+|Vegetable2Seed|Bean seeds|Space beans seeds. Insert in a Food Grower|
+|Vegetable3Growable|Mushroom|Restores health|
+|Vegetable3Seed|Mushroom seeds|Space mushroom seeds. Insert in a Food Grower|
+|VegetableGrower1|Food Grower|Grows food|
+|VegetableGrower2|T2 Food Grower|Grows food faster|
+|Vegetube1|T1 Vegetube|Insert a seed in this device to generate 0²|
+|Vegetube2|T2 Vegetube|Insert a seed in this device to generate 0²|
+|VegetubeOutside1|T3 Vegetube|Insert a seed in this device to generate 0²|
+|VehicleBeacon1|Vehicle – Beacon|Adds a beacon|
+|VehicleCrafter1|Vehicle station|Allows to create a vehicle and its upgrades|
+|VehicleEquipmentSize1|Vehicle – T1 Equipment increase|Increases the number of equipment slots|
+|VehicleEquipmentSize2|Vehicle – T2 Equipment increase|Increases the number of equipment slots|
+|VehicleInventorySize1|Vehicle – T1 Inventory increase|Increases the size of the inventory|
+|VehicleInventorySize2|Vehicle – T2 Inventory increase|Increases the size of the inventory|
+|VehicleInventorySize3|Vehicle – T3 Inventory increase|Increases the size of the inventory|
+|VehicleJetpack1|Jetpack for vehicle|Add this chip to your vehicle to be able to make it hover over ground.|
+|VehicleLights1|Vehicle – T1 Lights|Add lights|
+|VehicleLights2|Vehicle – T2 Lights|Improve lights|
+|VehicleLogistic1|Vehicle – Logistics|Activates the logistics system to a vehicle inventory|
+|VehicleOxygen1|Vehicle – Unlimited oxygen|Allows to breathe in the vehicle|
+|VehicleSpeed1|Vehicle – T1 Speed increase|Increases speed|
+|VehicleSpeed2|Vehicle – T2 Speed increase|Increases speed|
+|VehicleSpeed3|Vehicle – T3 Speed increase|Increases speed|
+|VehicleSpeed4|Vehicle – T4 Speed increase|Increases speed|
+|VehicleTruck|Vehicle – Rover|A vehicle to travel with|
+|VendingMachine1|Vending machine||
+|WallInside|Interior wall|Interior wall|
+|wallplain|Plain wall||
+|WallWaterLife|Aquatic life wall||
+|WardenArtefact1|Ancient civilization artefact|A rare ancient civilization artefact. This could prove useful in the future, you should keep it somewhere safe.|
+|WardenAustel|Warden's altar||
+|WardenDecipheringCodex|Wardens’ Deciphering Codex|A Wardens’ deciphering codex. Allows to understand the full extent of the Wardens' knowledge. Place it in an extraction platform container to escape the planet and join the scientists.|
+|WardenKey|Warden's key|This strange device seems to be used to open a mechanism|
+|WardensChip|Warden key detector|Equip this and explore the world to reveal wardens hidden structures|
+|WaterBottle1|Water bottle|Fully quench your thirst|
+|WaterCollector1|Atmospheric Water Collector|Automatically collects water from humid ambient air|
+|WaterCollector2|Lake Water Collector|Collects and filters water from water surfaces|
+|WaterFilter|Water Filter|Allows you to drink directly from lakes|
+|WaterLifeCollector1|Water life collector|Collects phytoplankton and fish eggs depending on its location|
+|window|Living compartment window|Glass wall for living compartments|
+|WindTurbine1|T2 Wind turbine||
+|WreckEntryLocked1|Access Console||
+|WreckEntryLocked2|Access Console||
+|WreckFusionGenerator|Fusion reactor||
+|wreckpilar|Debris||
 |WreckRockExplodable|WreckRockExplodable||
-|WreckSafe|Nagy Széf||
-|WreckServer|Technikai roncsok||
-|WreckWardrobe|Űrruha öltözőszekrény||
-|Zeolite|Zeolit||
+|WreckSafe|Big safe||
+|WreckServer|Technical debris||
+|WreckWardrobe|Spacesuits locker||
+|Zeolite|Zeolite||
