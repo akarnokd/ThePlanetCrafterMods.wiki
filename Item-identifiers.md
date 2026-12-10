@@ -1,4 +1,6 @@
-## v2.204
+## v2.208
+
+`/list-tech-names id --markdown`
 
 |ID|Name|Description|
 |--|--|--|
@@ -77,6 +79,8 @@
 |BlueprintFountainBig|BlueprintFountainBig||
 |BlueprintHologramGenerator|BlueprintHologramGenerator||
 |BlueprintLightBoxMedium|BlueprintLightBoxMedium||
+|BlueprintMagnetarisDioramaSmugglers|BlueprintMagnetarisDioramaSmugglers||
+|BlueprintMagnetarisDioramaWardenStudy|BlueprintMagnetarisDioramaWardenStudy||
 |BlueprintPod9xA|BlueprintPod9xA||
 |BlueprintPod9xB|BlueprintPod9xB||
 |BlueprintPod9xC|BlueprintPod9xC||
@@ -142,6 +146,7 @@
 |ButterflyFarm1|Butterfly farm|Insert butterfly larvae to increase insects levels|
 |ButterflyFarm2|T2 Butterfly Farm|Insert butterfly larvae to increase insects levels|
 |ButterflyFarm3|T3 Butterfly Farm|Insert butterfly larvae to increase insects levels|
+|CactusPot1|Cactus pot||
 |canister|Canister||
 |Chair1|Chair||
 |Chair2|Cozy chair||
@@ -214,6 +219,7 @@
 |EscapePod|Escape pod||
 |EscapePodHumble|EscapePodHumble||
 |EscapePodInterplanetary|EscapePodInterplanetary||
+|EscapePodInterplanetaryWithCraftingStation|EscapePodInterplanetaryWithCraftingStation||
 |EscapePodMagnetaris|EscapePodMagnetaris||
 |EscapePodToxicity|EscapePodToxicity||
 |ExerciseBike1|Indoor bike||
@@ -379,9 +385,11 @@
 |Jetpack3|T3 Jetpack|Allows you to fly in the air and increases displacement speed|
 |Jetpack4|T4 Jetpack|Allows you to fly in the air and increases displacement speed|
 |Jetpack5|T5 Jetpack|Allows you to fly in the air and increases displacement speed|
+|JukeBox1|Jukebox||
 |Keycard1|Access card|Used to open closed doors|
 |KeyCard2|Access card||
 |Ladder|Indoor ladder|Indoor ladder to climb between living compartments|
+|LanternFloor1|Floor lantern||
 |LarvaeBase1|Common larva|Use it in the incubator to create new species. Found outside when insect stage is reached.|
 |LarvaeBase2|Uncommon larva|Use it in the incubator to create new species. Found outside when insect stage is reached.|
 |LarvaeBase3|Rare larva|Use it in the incubator to create new species. Found outside when insect stage is reached.|
@@ -398,8 +406,10 @@
 |LightningProtection3|T3 lightning protection|Allows to stay under lightning even longer before getting hurt|
 |Locker1|Locker||
 |Magnesium|Magnesium||
-|MagnetarEnergyCell|Magnetar energy cell||
-|MagnetarEnergyCell2|T2 Magnetar energy cell||
+|MagnetarEnergyCell|Magnetar energy cell|Can be used to reactivate certain machines in the world, exactly like fusion energy cells.|
+|MagnetarEnergyCell2|T2 Magnetar energy cell|Can be used to reactivate certain machines in the world, exactly like fusion energy cells.|
+|MagnetarisDioramaSmugglers|Magnetaris Diorama A||
+|MagnetarisDioramaWardenStudy|Magnetaris Diorama B||
 |MagnetarLightning|Magnetar lightning||
 |MagnetarOrganic|Magnetar fruit||
 |MagnetarPlasma|Magnetar plasma||
@@ -513,7 +523,7 @@
 |ReactivableDroneStation|Reactivatable drone station||
 |ReactivableFoodGenerator|Reactivatable rocket reactor maker||
 |ReactivableLaunchPlatform2|Reactivatable T2 Launch Platform||
-|ReactivableMagnetismStabilizer1|ReactivableMagnetismStabilizer1||
+|ReactivableMagnetismStabilizer1|Reactivatable magnetic stabilizer||
 |ReactivableOreExtractor2Aluminium|Reactivatable aluminium extractor||
 |ReactivableOreExtractor2Ice|Reactivatable ice extractor||
 |ReactivableOreExtractor2RocketReactor|Reactivatable crafting machine||
